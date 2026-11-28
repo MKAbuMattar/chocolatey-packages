@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/r14dd/patent/releases/download/v0.14.3/patent-x86_64-pc-windows-msvc.zip'
-  checksum64     = '0ea4349947afa21e880f997e9716f60e5895b3bd24bd5d1e0e2a0688bd9a2659'
+  url64          = 'https://github.com/r14dd/patent/releases/download/v0.15.0/patent-x86_64-pc-windows-msvc.zip'
+  checksum64     = '76e1cbb660c2e3078e05977b67df00f0d62faa5b3f3026e250bf249664087f87'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
