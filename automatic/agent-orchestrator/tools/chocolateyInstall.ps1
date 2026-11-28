@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/OrchestratorInc/agent-orchestrator/releases/download/v0.15.6/Agent.Orchestrator.Setup.0.15.6.exe'
-  checksum64     = 'ea561c3b3b5620683dd4bd88c11feb4eeb79813e4c3084b6f3eae4dfca831929'
+  url64          = 'https://github.com/OrchestratorInc/agent-orchestrator/releases/download/v0.15.7/Agent.Orchestrator.Setup.0.15.7.exe'
+  checksum64     = 'a1648793e7f3aab77d223456dff0aabef6f51bcabfeec908888cccb8028ad6af'
   checksumType64 = 'sha256'
   softwareName   = 'Agent Orchestrator*'
   silentArgs     = '/S'
