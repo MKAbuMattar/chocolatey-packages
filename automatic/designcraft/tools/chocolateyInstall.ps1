@@ -6,8 +6,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-windows-x64.msi'
-  checksum64     = '204c0fdc89fcd101f550b2bbd4bcf22b775939fffb255e0c0be0dbff76a45676'
+  url64          = 'https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64.msi'
+  checksum64     = 'f6d3c2f84b63fe16a543b4b8c93b7f2426d7037501a6e1d14f75c768586d177c'
   checksumType64 = 'sha256'
   softwareName   = 'DesignCraft*'
   silentArgs     = '/qn /norestart ALLUSERS=1'
