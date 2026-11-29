@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/traccar/traccar/releases/download/v6.17.0/traccar-windows-64-6.17.0.zip'
-  checksum64     = 'e321921a4af0d9eb06e3cae09117561b05b212da075c152fb589f6180527b015'
+  url64          = 'https://github.com/traccar/traccar/releases/download/v6.18.0/traccar-windows-64-6.18.0.zip'
+  checksum64     = '3ed65aa1f8c0d311a02f912836739431de2b8f7fc266b88186778e6f85010dd0'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
