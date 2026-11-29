@@ -6,8 +6,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-windows-x64.msi'
-  checksum64     = 'a2a179eba42b72f77eb0714fbf5570470a173fb913bc7443dabd536c0f08253c'
+  url64          = 'https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-x64.msi'
+  checksum64     = '164177a89e6237b848aaf0a10064b33b2f14a28dca6a9ffb277bb7aaa8792d92'
   checksumType64 = 'sha256'
   softwareName   = 'CADCraft*'
   silentArgs     = '/qn /norestart ALLUSERS=1'

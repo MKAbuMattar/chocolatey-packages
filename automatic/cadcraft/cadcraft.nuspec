@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>cadcraft</id>
-    <version>0.20.1</version>
+    <version>0.21.0</version>
     <title>CADCraft</title>
     <authors>storytold</authors>
     <owners>Mohammad Abu Mattar</owners>
@@ -26,7 +26,7 @@ It also puts `cadcraft-cli` on the PATH: `cadcraft-cli mcp` runs
 CADCraft's MCP server, so AI agents can drive the app.
 ]]></description>
     <summary>Open-source computer-aided design and drafting app, written in Rust</summary>
-    <releaseNotes>https://github.com/storytold/cadcraft/releases/tag/v0.20.1</releaseNotes>
+    <releaseNotes>https://github.com/storytold/cadcraft/releases/tag/v0.21.0</releaseNotes>
     <copyright>Copyright (c) 2026 ArtCraft Team and the CADCraft contributors</copyright>
     <tags>cadcraft cad drafting dxf autocad design rust</tags>
     <projectSourceUrl>https://github.com/storytold/cadcraft</projectSourceUrl>
