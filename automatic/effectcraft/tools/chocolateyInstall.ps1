@@ -6,8 +6,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-windows-x64.msi'
-  checksum64     = '6dc25ea09779707783c64d74c17234f4f937970ccc5193383ba90c39907becf2'
+  url64          = 'https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64.msi'
+  checksum64     = '719f99df027970209265d625e45229799187b5370bf77e1274bb5bbca911c6b7'
   checksumType64 = 'sha256'
   softwareName   = 'EffectCraft*'
   silentArgs     = '/qn /norestart ALLUSERS=1'
