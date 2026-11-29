@@ -6,8 +6,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-0.19.1-windows-x64.msi'
-  checksum64     = 'a6d8532feefeb012167b5adeda39db6ade454a732e2c5b2daf4fe30ce074609c'
+  url64          = 'https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-windows-x64.msi'
+  checksum64     = '1c257edf62fad88e4bf0a737e22a635230b9181cb4452725c0aeb69c4e7e388d'
   checksumType64 = 'sha256'
   softwareName   = 'GridCraft*'
   silentArgs     = '/qn /norestart ALLUSERS=1'
