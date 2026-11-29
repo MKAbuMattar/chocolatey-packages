@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>soundcraft</id>
-    <version>0.20.1</version>
+    <version>0.21.0</version>
     <title>SoundCraft</title>
     <authors>storytold</authors>
     <owners>Mohammad Abu Mattar</owners>
@@ -26,7 +26,7 @@ It also puts `soundcraft-cli` on the PATH: `soundcraft-cli mcp` runs
 SoundCraft's MCP server, so AI agents can drive the app.
 ]]></description>
     <summary>Open-source digital audio workstation for recording, editing and mixing, written in Rust</summary>
-    <releaseNotes>https://github.com/storytold/soundcraft/releases/tag/v0.20.1</releaseNotes>
+    <releaseNotes>https://github.com/storytold/soundcraft/releases/tag/v0.21.0</releaseNotes>
     <copyright>Copyright (c) 2026 ArtCraft Team and the SoundCraft contributors</copyright>
     <tags>soundcraft daw audio music recording mixing midi rust</tags>
     <projectSourceUrl>https://github.com/storytold/soundcraft</projectSourceUrl>
