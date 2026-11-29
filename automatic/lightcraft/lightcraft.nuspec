@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>lightcraft</id>
-    <version>0.21.1</version>
+    <version>0.22.0</version>
     <title>LightCraft</title>
     <authors>storytold</authors>
     <owners>Mohammad Abu Mattar</owners>
@@ -25,7 +25,7 @@ It also puts `lightcraft-cli` on the PATH: `lightcraft-cli mcp` runs
 LightCraft's MCP server, so AI agents can drive the app.
 ]]></description>
     <summary>Open-source photo library and raw developer, written in Rust</summary>
-    <releaseNotes>https://github.com/storytold/lightcraft/releases/tag/v0.21.1</releaseNotes>
+    <releaseNotes>https://github.com/storytold/lightcraft/releases/tag/v0.22.0</releaseNotes>
     <copyright>Copyright (c) 2026 ArtCraft Team and the LightCraft contributors</copyright>
     <tags>lightcraft photo raw photography photo-library rust</tags>
     <projectSourceUrl>https://github.com/storytold/lightcraft</projectSourceUrl>
