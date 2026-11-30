@@ -5,8 +5,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 # FieldCraft ships only a portable zip for Windows.
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/tangency-labs/fieldcraft/releases/download/v0.8.1/fieldcraft-0.8.1-windows-x64.zip'
-  checksum64     = 'c30910c67ba0d91477829c187583a9d7add5ede04391505ee531fb6ea3eac323'
+  url64          = 'https://github.com/tangency-labs/fieldcraft/releases/download/v0.9.0/fieldcraft-0.9.0-windows-x64.zip'
+  checksum64     = 'ed3737a5dcc7da93fd9f20b8ce13ede27770d6d328d2091c1ea3731aa6b4942d'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
