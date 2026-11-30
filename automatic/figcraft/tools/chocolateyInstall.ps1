@@ -6,8 +6,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-windows-x64.msi'
-  checksum64     = 'ac443eae9751cb129e030f2d5ee1bf5cc1fbd8c0da1650bbfe590a928a01971e'
+  url64          = 'https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-windows-x64.msi'
+  checksum64     = 'cb5562d3bb093b5035329b85378f35c1564062256c346fcf0eb859a287dd8764'
   checksumType64 = 'sha256'
   softwareName   = 'FigCraft*'
   silentArgs     = '/qn /norestart ALLUSERS=1'
