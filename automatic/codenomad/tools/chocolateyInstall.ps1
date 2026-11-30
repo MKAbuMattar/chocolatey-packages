@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v1.2.0/CodeNomad-Electron-windows-x64-1.2.0.zip'
-  checksum64     = 'a0652ce0eea18f74457a2afa3b3554bbc3d4cd7107a49f24a209d2a5602792a0'
+  url64          = 'https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v1.2.1/CodeNomad-Electron-windows-x64-1.2.1.zip'
+  checksum64     = 'b891ee59e6bee24d7300f861f01dc76a45a791fe83ae3cc658c2a4a58d29a5c8'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
