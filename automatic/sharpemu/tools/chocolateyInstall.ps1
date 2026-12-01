@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/sharpemu/sharpemu/releases/download/v0.0.8-ember/sharpemu-0.0.8-ember-win-x64.zip'
-  checksum64     = '90bc73f0a87cee238dffa0328bc4bd5bf2bd23831fe6f4888e282fcff8e6c229'
+  url64          = 'https://github.com/sharpemu/sharpemu/releases/download/v0.0.8-release.2/sharpemu-0.0.8-release.2-win-x64.zip'
+  checksum64     = '0c8bbd079e9bc98b8862c25d7ed0688dbb1a9f1a9d365dad56445ee3b51de490'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
