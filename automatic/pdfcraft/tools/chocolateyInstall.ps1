@@ -6,8 +6,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-windows-x64.msi'
-  checksum64     = 'bef7b8777406600a19bc6ff3eff06d933c354b00693c1580d18e0f79bce18674'
+  url64          = 'https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-windows-x64.msi'
+  checksum64     = 'fbc2216ed64053ccf48f088c58d1bd3b2408b218314064630eabafe8df33a5af'
   checksumType64 = 'sha256'
   softwareName   = 'PdfCraft*'
   silentArgs     = '/qn /norestart ALLUSERS=1'
