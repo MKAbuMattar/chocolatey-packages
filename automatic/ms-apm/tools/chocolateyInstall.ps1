@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/microsoft/apm/releases/download/v0.39.2/apm-windows-x86_64.zip'
-  checksum64     = '9cc6fc15bf8c3b0418bb088071f6c637b407282a8f7935c222282f709271e897'
+  url64          = 'https://github.com/microsoft/apm/releases/download/v0.39.3/apm-windows-x86_64.zip'
+  checksum64     = 'adacf19df153ae588d1d9051730480b96a38307de483f2fab50a1136e6f2f6ce'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
