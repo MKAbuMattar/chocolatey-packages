@@ -4,8 +4,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://downloads.cursor.com/grokbot/stable/win32-x64/1.4.0/Grok_Bot_1.4.0_Setup.exe'
-  checksum64     = '985ea82eb14288056ce7327915c303a04248c2ec4fcd37384842059fbc7d7025'
+  url64          = 'https://downloads.cursor.com/grokbot/stable/win32-x64/1.6.0/Grok_Bot_1.6.0_Setup.exe'
+  checksum64     = '669dcd311c92c9d1ad7a1c82067304919e4f5e587817341165f2354df2e3ef46'
   checksumType64 = 'sha256'
   softwareName   = 'Grok Bot*'
   silentArgs     = '/S'
