@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>pyrefly</id>
-    <version>1.5.1</version>
+    <version>1.5.2</version>
     <title>Pyrefly</title>
     <authors>pyrefly-org</authors>
     <owners>Mohammad Abu Mattar</owners>
@@ -23,7 +23,7 @@ config, then `pyrefly check` to type check it. See [pyrefly.org](https://pyrefly
 for more.
 ]]></description>
     <summary>A fast type checker and language server for Python</summary>
-    <releaseNotes>https://github.com/pyrefly-org/pyrefly/releases/tag/1.5.1</releaseNotes>
+    <releaseNotes>https://github.com/pyrefly-org/pyrefly/releases/tag/1.5.2</releaseNotes>
     <copyright>Copyright Meta Platforms, Inc. and affiliates</copyright>
     <tags>pyrefly python type-checker typing language-server lsp rust cli</tags>
     <projectSourceUrl>https://github.com/pyrefly-org/pyrefly</projectSourceUrl>

@@ -3,8 +3,8 @@
 # The zip holds only pyrefly.exe, which choco shims onto PATH.
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/pyrefly-org/pyrefly/releases/download/1.5.1/pyrefly-windows-x86_64.zip'
-  checksum64     = 'fd65c5e0d08144ce6860ae5396b69445e6d9775064103db33222ecec5b5cea38'
+  url64          = 'https://github.com/pyrefly-org/pyrefly/releases/download/1.5.2/pyrefly-windows-x86_64.zip'
+  checksum64     = '89a8816de74b3743d179b6ee903647a889de282484d418aa9775d5814fd1f47c'
   checksumType64 = 'sha256'
   unzipLocation  = Split-Path -Parent $MyInvocation.MyCommand.Definition
 }
