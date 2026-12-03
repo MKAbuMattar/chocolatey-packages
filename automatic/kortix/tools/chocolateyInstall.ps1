@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/kortix-ai/CompanyOS/releases/download/v0.16.5/Kortix-Setup-0.16.5.exe'
-  checksum64     = '383e3ed0890abfd5b560aca083d52e71285699833da318667feb12ac1678af18'
+  url64          = 'https://github.com/kortix-ai/CompanyOS/releases/download/v0.16.10/Kortix-Setup-0.16.10.exe'
+  checksum64     = '83c88341cfec89cd7152485aed9162de5853a730dedc57a5ed83b80c006eb1bb'
   checksumType64 = 'sha256'
   softwareName   = 'Kortix*'
   silentArgs     = '/S'
