@@ -5,8 +5,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/l0ng-ai/openidea/releases/download/v0.1.56/OpenIDEA_0.1.56_x64_en-US.msi'
-  checksum64     = 'c43cb7fe0ad8ae5d36e011a4e49f59cb560f35ccd927840b519faf9d5fb5d291'
+  url64          = 'https://github.com/l0ng-ai/openidea/releases/download/v0.1.57/OpenIDEA_0.1.57_x64_en-US.msi'
+  checksum64     = 'be0226d6924209ed23c3657a21c382d543f7d64ddecdfb432d9906ed0635a2db'
   checksumType64 = 'sha256'
   softwareName   = 'OpenIDEA*'
   silentArgs     = '/qn /norestart'
