@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/KytyPS5/KytyPS5/releases/download/KytyPS5-2026-11-30-86a5da1/KytyPS5-2026-11-30-86a5da1-Windows-x64.zip'
-  checksum64     = '5966e12660199c9d58f7a64de88eb84592f9bc0f869816496655ee1b2f82354b'
+  url64          = 'https://github.com/KytyPS5/KytyPS5/releases/download/KytyPS5-2026-12-04-d3e3251/KytyPS5-2026-12-04-d3e3251-Windows-x64.zip'
+  checksum64     = 'fe9d6a1541fb995b01a96b0323af47420ce7a3c6460fd2356c1133b601113ca0'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
