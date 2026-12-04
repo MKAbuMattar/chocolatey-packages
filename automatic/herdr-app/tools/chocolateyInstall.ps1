@@ -9,8 +9,8 @@ $archive = Join-Path $toolsPath 'herdr-app.tar.gz'
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileFullPath   = $archive
-  url64          = 'https://releases.herdr.dev/app/0.1.18/herdr-app-windows-x86_64.tar.gz'
-  checksum64     = 'e6e78e1bec1f47bd0d94dbc872a5670f4ac9c8f6740210b62365ab8b28f897c1'
+  url64          = 'https://releases.herdr.dev/app/0.1.20/herdr-app-windows-x86_64.tar.gz'
+  checksum64     = 'f6c44134449aba6faa3c50e06abd109535eaf62af48bc5b9e96565a88aa93327'
   checksumType64 = 'sha256'
 }
 Get-ChocolateyWebFile @packageArgs
