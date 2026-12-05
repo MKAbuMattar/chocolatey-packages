@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/koala73/worldmonitor/releases/download/v2.11.8/World.Monitor_2.11.8_x64_en-US.msi'
-  checksum64     = '6f5f6c0fd1ab633b2611e5c273206d90804b625c74212ba15cab41040fd1157a'
+  url64          = 'https://github.com/koala73/worldmonitor/releases/download/v2.11.10/World.Monitor_2.11.10_x64_en-US.msi'
+  checksum64     = 'd620ea17a15dabf66c2cbc167e3918ad241b78e74114b9becf88448e081dd242'
   checksumType64 = 'sha256'
   softwareName   = 'World Monitor*'
   silentArgs     = '/qn /norestart'
