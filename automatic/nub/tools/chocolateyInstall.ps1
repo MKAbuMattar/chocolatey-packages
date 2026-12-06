@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/nubjs/nub/releases/download/v0.11.3/nub-win32-x64.zip'
-  checksum64     = 'e93a0e52d6f8c71bfb8e40142c6dd53e3bf2832641b4e4761a7edf768ddeac98'
+  url64          = 'https://github.com/nubjs/nub/releases/download/v0.11.4/nub-win32-x64.zip'
+  checksum64     = '16aa0667bc9df269487b68a783222845d953e0ced7cb016c239565ede2a5e4a2'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
