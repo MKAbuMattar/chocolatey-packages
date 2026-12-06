@@ -5,8 +5,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.66/FreeLLMAPI-Setup-0.16.66.exe'
-  checksum64     = '7776ea6c41851b6ff209ed5c18741a7384e299d3d57a6e5e0832443623ccb065'
+  url64          = 'https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.67/FreeLLMAPI-Setup-0.16.67.exe'
+  checksum64     = '2c0b32452e5a8c75bebb9f100317dd3de9f2d4898478ade929fc80c7e07bcdaf'
   checksumType64 = 'sha256'
   softwareName   = 'FreeLLMAPI*'
   silentArgs     = '/S'
