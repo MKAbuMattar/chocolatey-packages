@@ -6,8 +6,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-x64.msi'
-  checksum64     = '9e43ee0234aff8a0002077cfa96d56dee9c18e2b8546ba7fad0a3b28781c158f'
+  url64          = 'https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-x64.msi'
+  checksum64     = 'a20b6717396d9cac5393b099df5d7d8067358a57dfed77cbbc69edc7eff36f67'
   checksumType64 = 'sha256'
   softwareName   = 'FilmCraft*'
   silentArgs     = '/qn /norestart ALLUSERS=1'
