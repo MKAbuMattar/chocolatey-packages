@@ -6,8 +6,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/storytold/photocraft/releases/download/v0.24.1/photocraft-0.24.1-windows-x64.msi'
-  checksum64     = 'f6c51e6b6ea6b219d5e350ef63b43e928d4ac80b289e2d42b09cedbd8c1b121e'
+  url64          = 'https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-windows-x64.msi'
+  checksum64     = '862d1ec09e3e55e1ee77d0d0a2ec865d86d3405b77a557fbef442fd2b2058d16'
   checksumType64 = 'sha256'
   softwareName   = 'PhotoCraft*'
   silentArgs     = '/qn /norestart ALLUSERS=1'
