@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/JustVugg/colibri/releases/download/v2.3.0/colibri-v2.3.0-windows-x86_64.zip'
-  checksum64     = '541ea0a8f268ef6eabfb73a579123a9180ffdabe3b8a47c8c449c4d1883fec7b'
+  url64          = 'https://github.com/JustVugg/colibri/releases/download/v2.4.0/colibri-v2.4.0-windows-x86_64.zip'
+  checksum64     = '7ca472458bb8770c10f3cc6aebda528a9af97e92fc5dcce2c547a831612a5bd0'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
