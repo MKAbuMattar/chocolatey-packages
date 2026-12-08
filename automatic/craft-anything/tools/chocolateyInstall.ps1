@@ -6,8 +6,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-windows-x64.msi'
-  checksum64     = 'e0d4daf96d657f98efda7348b20d399b183f2411cde00aea0116a685e6af2cdd'
+  url64          = 'https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-windows-x64.msi'
+  checksum64     = '784de4d52b859c7f7750c361ee7fe3290527e8b24092f38738c11361edd926fe'
   checksumType64 = 'sha256'
   softwareName   = 'Craft Anything*'
   silentArgs     = '/qn /norestart ALLUSERS=1'
