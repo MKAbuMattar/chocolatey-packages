@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/oop7/YTSage/releases/download/v5.6.5/YTSage-v5.6.5-Setup.exe'
-  checksum64     = '2e5c4d1c5fa1b70e583e0e4bba80f3b5334ab46fadaa2a2eefe4b4ca6a922f60'
+  url64          = 'https://github.com/oop7/YTSage/releases/download/v5.7.8/YTSage-v5.7.8-Setup.exe'
+  checksum64     = 'bb1ca4569175a88c52e084236eced882b272179cf083ae000b364c9681e5a72f'
   checksumType64 = 'sha256'
   softwareName   = 'YTSage*'
   silentArgs     = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-'
