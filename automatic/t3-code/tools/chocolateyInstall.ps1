@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/pingdotgg/t3code/releases/download/v0.1.14/T3-Code-0.1.14-x64.exe'
-  checksum64     = '8c1f0d19635dad6d309a54bc22bb7b6fe2fd824c959cefdc03c4ffecbe6dcb53'
+  url64          = 'https://github.com/pingdotgg/t3code/releases/download/v0.1.15/T3-Code-0.1.15-x64.exe'
+  checksum64     = '810c89eda2f6de55630d0b408b3b80037a04af2be78f3b37ed0a61ed86dc16ed'
   checksumType64 = 'sha256'
   softwareName   = 'T3 Code*'
   silentArgs     = '/S'
