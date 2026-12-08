@@ -6,8 +6,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/storytold/materialcraft/releases/download/v0.4.1/materialcraft-0.4.1-windows-x64.msi'
-  checksum64     = '542a7334778e258c0c5428dfad2f97dc898212019bb8cdebf6bc4596c6705688'
+  url64          = 'https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-windows-x64.msi'
+  checksum64     = '7b4ff188cc343af94f34480408f6625b8a6b1de621ca495b776d1b26d92078b0'
   checksumType64 = 'sha256'
   softwareName   = 'MaterialCraft*'
   silentArgs     = '/qn /norestart ALLUSERS=1'
