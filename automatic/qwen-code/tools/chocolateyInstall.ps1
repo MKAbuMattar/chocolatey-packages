@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/QwenLM/qwen-code/releases/download/v0.29.7/qwen-code-win-x64.zip'
-  checksum64     = '8b444d72a97905002a26e4aed29160457f9ca0a239c00bae9fb1ce3005603894'
+  url64          = 'https://github.com/QwenLM/qwen-code/releases/download/v0.29.8/qwen-code-win-x64.zip'
+  checksum64     = 'c8644bfad8fb05c124e1885a0c0ebf920d26301bab61b9a0ebf74e6124470e42'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
