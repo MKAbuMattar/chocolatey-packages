@@ -6,8 +6,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 # Chocolatey shims; the .bat helpers beside them are not.
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.4/codewhale-windows-x64.zip'
-  checksum64     = 'ed7489fbeea18492c5e96b1da2ccf59f0a826d0825b27e45f736ef9f4d97f788'
+  url64          = 'https://github.com/codewhale-hq/Codewhale/releases/download/v0.10.5/codewhale-windows-x64.zip'
+  checksum64     = '7ace885e0a0ec8471bd905ee72df54435f17fd0c87136adddcc8b3720384e11c'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
