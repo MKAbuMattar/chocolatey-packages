@@ -5,8 +5,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/storytold/craft-launcher/releases/download/v0.20.7/artcraft-launcher-0.20.7-windows-x64.msi'
-  checksum64     = 'e7c58daf3ee24a3e4a85306d263ab0a53ea9e39c86fcbe80772773c27e3c8ce7'
+  url64          = 'https://github.com/storytold/craft-launcher/releases/download/v0.20.9/artcraft-launcher-0.20.9-windows-x64.msi'
+  checksum64     = 'd6a9ec7af9622ad1957b76e74c43e060d62c204f8a8bf79fe56ca23cbfcd2558'
   checksumType64 = 'sha256'
   softwareName   = 'ArtCraft Launcher*'
   silentArgs     = '/qn /norestart'
