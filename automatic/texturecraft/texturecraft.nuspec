@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>texturecraft</id>
-    <version>0.7.2</version>
+    <version>0.7.3</version>
     <title>TextureCraft</title>
     <authors>storytold</authors>
     <owners>Mohammad Abu Mattar</owners>
@@ -25,7 +25,7 @@ It also puts `texturecraft-cli` on the PATH: `texturecraft-cli mcp` runs
 TextureCraft's MCP server, so AI agents can drive the app.
 ]]></description>
     <summary>Open-source 3D texture painting app, written in Rust</summary>
-    <releaseNotes>https://github.com/storytold/texturecraft/releases/tag/v0.7.2</releaseNotes>
+    <releaseNotes>https://github.com/storytold/texturecraft/releases/tag/v0.7.3</releaseNotes>
     <copyright>Copyright (c) 2026 ArtCraft Team and the TextureCraft contributors</copyright>
     <tags>texturecraft texture-painting 3d pbr materials texturing rust</tags>
     <projectSourceUrl>https://github.com/storytold/texturecraft</projectSourceUrl>
