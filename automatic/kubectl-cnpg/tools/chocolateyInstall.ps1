@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/cloudnative-pg/cloudnative-pg/releases/download/v1.30.2/kubectl-cnpg_1.30.2_windows_x86_64.tar.gz'
-  checksum64     = '3cd6dae07bc9176a1808b86e8e7f06df438d030c4288fc85e352fc67c355612e'
+  url64          = 'https://github.com/cloudnative-pg/cloudnative-pg/releases/download/v1.30.3/kubectl-cnpg_1.30.3_windows_x86_64.tar.gz'
+  checksum64     = '4cbef679b47b1ea5539288b2c2f3e22ff0cc2a098bcb6dddfb17ab144bacf994'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
