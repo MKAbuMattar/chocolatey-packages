@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/n0-computer/iroh/releases/download/v1.6.0/iroh-relay-v1.6.0-x86_64-pc-windows-msvc.zip'
-  checksum64     = 'd7daf9a18ac12222cf64e020c5defaa2657f534bf3f41cb6e2e4d153065b0c61'
+  url64          = 'https://github.com/n0-computer/iroh/releases/download/v1.7.0/iroh-relay-v1.7.0-x86_64-pc-windows-msvc.zip'
+  checksum64     = 'da7c9eab71622fc04e43c0cdc036a7764736c177304976375e69f1993d29302f'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
