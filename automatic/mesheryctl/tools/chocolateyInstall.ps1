@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/meshery/meshery/releases/download/v1.0.86/mesheryctl_1.0.86_Windows_x86_64.zip'
-  checksum64     = 'f561ee361d51cf72c06675d956b18b659b1de8ea1cfd53da0bfa7d24e76ee0f3'
+  url64          = 'https://github.com/meshery/meshery/releases/download/v1.0.87/mesheryctl_1.0.87_Windows_x86_64.zip'
+  checksum64     = '60f2630cc215b659f8045cade0f644a2e3518b6147efd3aab05230bfb9d1c4ba'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
