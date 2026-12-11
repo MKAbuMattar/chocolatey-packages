@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/servo/servo/releases/download/v0.8.0/servo-x86_64-windows-msvc.zip'
-  checksum64     = '0fca2f4d7e6107304631f7b9031edf0df2c3d88e0570cd19cde2ef90379bee8c'
+  url64          = 'https://github.com/servo/servo/releases/download/v0.9.0/servo-x86_64-windows-msvc.zip'
+  checksum64     = '138a9150ede0c7a0fd14c0fb2ba51742c02939d1a14600763a4fe58046722c57'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
