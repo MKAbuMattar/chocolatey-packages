@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/ever-co/gauzy-agent/releases/download/v111.331.18/gauzy-agent-x64-111.331.18.exe'
-  checksum64     = 'e4bbc60bebc4fc4ba1b0cf063475d5997e3ea9acf37d5ab55b2567dd12b73ad6'
+  url64          = 'https://github.com/ever-co/gauzy-agent/releases/download/v111.332.2/gauzy-agent-x64-111.332.2.exe'
+  checksum64     = '57c4ba2b7eb11414e5ba2e6db7b96df2b53db25d78c45e9225043801ecc6bcee'
   checksumType64 = 'sha256'
   softwareName   = 'Gauzy*'
   silentArgs     = '/S'
