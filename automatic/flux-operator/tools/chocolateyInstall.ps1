@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.1/flux-operator_0.64.1_windows_amd64.zip'
-  checksum64     = '8a036aa239f4cbc75d7e9505f902e14b4ee2e198af1a7092a7c69811e5b2044f'
+  url64          = 'https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.65.0/flux-operator_0.65.0_windows_amd64.zip'
+  checksum64     = 'f36d59c4a64dd1ee52b43d6f44e2927495146f68ede237603bb66b85d7f566f5'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
