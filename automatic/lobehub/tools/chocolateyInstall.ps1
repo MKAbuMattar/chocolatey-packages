@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/lobehub/lobehub/releases/download/v2.3.7/LobeHub-2.3.7-setup.exe'
-  checksum64     = '14e855ceb3aa1e3ab01df13fd14412365ea73b2bc00150c680344ee7552ebc84'
+  url64          = 'https://github.com/lobehub/lobehub/releases/download/v2.3.9/LobeHub-2.3.9-setup.exe'
+  checksum64     = 'e1b6ba9b56225077f0fd68a60de3e4ad2701ef7a924d67533ef7e200fff4656a'
   checksumType64 = 'sha256'
   softwareName   = 'LobeHub*'
   silentArgs     = '/S'
