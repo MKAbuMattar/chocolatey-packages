@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/usestrix/strix/releases/download/v1.8.0/strix-1.8.0-windows-x86_64.zip'
-  checksum64     = 'a4c99774536328464fdb544303d4c831fb7d920a3bfb8bad85e2b26abf294b77'
+  url64          = 'https://github.com/usestrix/strix/releases/download/v1.8.1/strix-1.8.1-windows-x86_64.zip'
+  checksum64     = '31bc1e10863d31a3bf469b6eff49ce80bc1bda9250d95d7582ce3cffddf929d0'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
