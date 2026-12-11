@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/boring-registry/boring-registry/releases/download/v0.21.0/boring-registry_0.21.0_Windows_x86_64.tar.gz'
-  checksum64     = '5f4a6e8920f8854d282c546dcf479d663f0ada4cf9ec02442aaa179e3b96b272'
+  url64          = 'https://github.com/boring-registry/boring-registry/releases/download/v0.21.1/boring-registry_0.21.1_Windows_x86_64.tar.gz'
+  checksum64     = '199eeaace2ebd6ead1839277ec20a908e84fcdf3950237d2c8a00834089413b6'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
