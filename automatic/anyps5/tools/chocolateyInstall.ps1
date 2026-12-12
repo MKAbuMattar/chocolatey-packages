@@ -6,8 +6,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 # system libraries beside it. Both come from the same release, so install both.
 $relinker = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/relinker-v0.1.5.exe'
-  checksum64     = '541fa50fb7255be93111b72ebe5c320f3ccb936905f8f522914f233177ca17e7'
+  url64          = 'https://github.com/boykopovar/AnyPS5/releases/download/v0.1.6/relinker-v0.1.6.exe'
+  checksum64     = 'fd727920a0e83a80481154e928be202ce1f9a16531400c0d51a2f5ad661322a9'
   checksumType64 = 'sha256'
   fileFullPath   = Join-Path $toolsPath 'relinker.exe'
 }
@@ -15,8 +15,8 @@ Get-ChocolateyWebFile @relinker
 
 # Separate variables, not url64/checksum64 keys: AU's replacements run line by line, so
 # a second url64 line would be rewritten to the relinker's URL.
-$librariesUrl = 'https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/prx-windows-v0.1.5.zip'
-$librariesChecksum = 'd026931807f977d9ce21d07bcecd8dd229e652ec849414ac69cefcab4cc96a57'
+$librariesUrl = 'https://github.com/boykopovar/AnyPS5/releases/download/v0.1.6/prx-windows-v0.1.6.zip'
+$librariesChecksum = '9d954b01ef723e7b07be51cae78285b6cdaf171665845af9aded1f7f218e3a0a'
 $libraries = @{
   packageName    = "$env:ChocolateyPackageName-libs"
   url64          = $librariesUrl
