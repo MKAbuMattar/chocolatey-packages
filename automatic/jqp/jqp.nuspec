@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>jqp</id>
-    <version>0.8.0</version>
+    <version>0.9.0</version>
     <title>jqp</title>
     <authors>noahgorstein</authors>
     <owners>Mohammad Abu Mattar</owners>
@@ -15,7 +15,7 @@
 A TUI playground to experiment with jq.
 ]]></description>
     <summary>A TUI playground to experiment with jq</summary>
-    <releaseNotes>https://github.com/noahgorstein/jqp/releases/tag/v0.8.0</releaseNotes>
+    <releaseNotes>https://github.com/noahgorstein/jqp/releases/tag/v0.9.0</releaseNotes>
     <copyright>Copyright 2022 Noah Gorstein</copyright>
     <tags>jqp go jq tui json cli</tags>
     <projectSourceUrl>https://github.com/noahgorstein/jqp</projectSourceUrl>

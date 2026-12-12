@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/noahgorstein/jqp/releases/download/v0.8.0/jqp_Windows_x86_64.tar.gz'
-  checksum64     = '9d62970c1355705c7050788f70fe597f65f1fe808a7b29fc34876c90bf509c17'
+  url64          = 'https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Windows_x86_64.tar.gz'
+  checksum64     = '926a509b9fb5fd8d5876a1db42a79baf46de2e14948bc2b19e3d1069fdd42476'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
