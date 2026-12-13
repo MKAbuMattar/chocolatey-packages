@@ -4,8 +4,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/ymusic-io/YMusicV4/releases/download/release-v4.0.28/YMusic-4.0.28-windows-x64-setup.exe'
-  checksum64     = '19c13c2f8de680e05b9b2ae220da54782f9b3f1cf9d2c38fc1a526dc52de6fee'
+  url64          = 'https://github.com/ymusic-io/YMusicV4/releases/download/release-v4.0.29/YMusic-4.0.29-windows-x64-setup.exe'
+  checksum64     = '692ed6b24e07fcfdceb7e3776cd022970e4957e82fcb50cf6b8bed7af0592f15'
   checksumType64 = 'sha256'
   softwareName   = 'YMusic*'
   silentArgs     = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-'
