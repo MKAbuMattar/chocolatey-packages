@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/pbakaus/impeccable/releases/download/engine-v0.1.46/impeccable-windows-x64.exe'
-  checksum64     = 'f5e6080bfc6fa27c066e2cbbdb3e08301cf380052a5192245d9f636be11d683b'
+  url64          = 'https://github.com/pbakaus/impeccable/releases/download/engine-v0.1.47/impeccable-windows-x64.exe'
+  checksum64     = '0b7f2492347095ad02ce48b2ab45693c9e7fcbe071021b6d7a6e1e913105511a'
   checksumType64 = 'sha256'
   fileFullPath   = Join-Path $toolsPath 'impeccable.exe'
 }
