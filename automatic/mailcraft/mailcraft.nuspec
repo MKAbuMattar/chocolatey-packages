@@ -8,7 +8,7 @@
     <owners>Mohammad Abu Mattar</owners>
     <licenseUrl>https://github.com/UCSLabs/mailcraft/blob/main/LICENSE-APACHE</licenseUrl>
     <projectUrl>https://mailcraft.work</projectUrl>
-    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@main/icons/mailcraft.png</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@a135897f3cde8d431ccdeb537c99c06ed86760d1/icons/mailcraft.png</iconUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <description><![CDATA[## What is MailCraft?
 
