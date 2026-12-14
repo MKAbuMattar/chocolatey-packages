@@ -146,7 +146,10 @@ function Get-GitHubRelease {
 
 
     if (!$TagPrefix -and !$TagPattern -and !$WithAsset -and !$WithAssetPattern -and !$WithAssetTemplate) {
-        return Invoke-GitHubApi "https://api.github.com/repos/$Repo/releases/latest"
+        # /releases/latest answers 404 while a repo has no release marked latest, as
+        # VoiceStudio did on 7-8 Dec; the release list below still finds the newest.
+        try { return Invoke-GitHubApi "https://api.github.com/repos/$Repo/releases/latest" }
+        catch { if ("$_" -notmatch 'GitHub API 404') { throw } }
     }
 
     # A busy monorepo can push one component's newest release past the first page.
