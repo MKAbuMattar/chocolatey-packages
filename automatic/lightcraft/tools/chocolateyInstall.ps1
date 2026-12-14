@@ -6,8 +6,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-x64.msi'
-  checksum64     = '4b5aac051e096b1fd61951ab193b9223f3699cccc9f4d024bb8af8ee691effff'
+  url64          = 'https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-x64.msi'
+  checksum64     = '267cc12d5d7f6249bd26d47d7a6425d8b1b2d09fd5a152c11d8b06aac686e0da'
   checksumType64 = 'sha256'
   softwareName   = 'LightCraft*'
   silentArgs     = '/qn /norestart ALLUSERS=1'
