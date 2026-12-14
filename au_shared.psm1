@@ -146,7 +146,10 @@ function Get-GitHubRelease {
 
 
     if (!$TagPrefix -and !$TagPattern -and !$WithAsset -and !$WithAssetPattern -and !$WithAssetTemplate) {
-        return Invoke-GitHubApi "https://api.github.com/repos/$Repo/releases/latest"
+        # /releases/latest answers 404 while a repo has no release marked latest, as
+        # VoiceStudio did on 7-8 Dec; the release list below still finds the newest.
+        try { return Invoke-GitHubApi "https://api.github.com/repos/$Repo/releases/latest" }
+        catch { if ("$_" -notmatch 'GitHub API 404') { throw } }
     }
 
     # A busy monorepo can push one component's newest release past the first page.
@@ -282,8 +285,10 @@ function Get-GitHubLatest {
 
         .Parameter RequireAsset
             Search only releases that carry -Asset, for upstreams that publish
-            releases without the Windows build. Without it, the release picked is
-            still swapped for the newest one carrying the asset when it lacks it.
+            releases without the Windows build. A templated -Asset is checked against
+            each release's own version. Without it, the release picked is still
+            swapped for the newest one carrying the asset when it lacks it, with a
+            warning.
 
         .Parameter TagPrefix
             See Get-GitHubRelease. Also dropped from the tag to get the version.
@@ -320,17 +325,14 @@ function Get-GitHubLatest {
     )
 
     if (!$Asset -and !$AssetPattern) { throw 'Get-GitHubLatest needs -Asset or -AssetPattern' }
-    # Releases are filtered by asset name, which is only known once the release is
-    # picked, so a templated name cannot be the thing releases are searched for.
-    if ($RequireAsset -and !$AssetPattern -and $Asset -match '{(version|tag)}') {
-        throw 'Get-GitHubLatest -RequireAsset needs a literal -Asset or an -AssetPattern'
-    }
 
     $find = @{ Repo = $Repo; PerPage = $PerPage; MaxPages = $MaxPages }
     if ($TagPrefix) { $find.TagPrefix = $TagPrefix }
     if ($TagPattern) { $find.TagPattern = $TagPattern }
     if ($RequireAsset) {
+        # A templated name is expanded against each release's own tag while searching.
         if ($AssetPattern) { $find.WithAssetPattern = $AssetPattern }
+        elseif ($Asset -match '{(version|tag)}') { $find.WithAssetTemplate = $Asset }
         else { $find.WithAsset = $Asset }
     }
 

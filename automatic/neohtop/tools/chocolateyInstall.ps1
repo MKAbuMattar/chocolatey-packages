@@ -1,16 +1,16 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
-
+# A Tauri NSIS installer, so /S. It installs per user, into the account running choco.
+# Up to 1.2.0 upstream shipped a portable exe, which this package shimmed instead.
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/Abdenasser/neohtop/releases/download/v1.2.0/NeoHtop_1.2.0_x64.exe'
-  checksum64     = 'e7930797eb8bcafbb22aecfefdf01a77527ec46069b8a8491215d33dabb9c2db'
+  fileType       = 'EXE'
+  url64          = 'https://github.com/Abdenasser/neohtop/releases/download/v1.3.0/NeoHtop_1.3.0_x64-setup.exe'
+  checksum64     = '1fea282f1bdf0c0397781608ade0c46f823b4d2c5f7176c89f87f44b6bd38638'
   checksumType64 = 'sha256'
-  fileFullPath   = Join-Path $toolsPath 'NeoHtop.exe'
+  softwareName   = 'NeoHtop*'
+  silentArgs     = '/S'
+  validExitCodes = @(0)
 }
 
-Get-ChocolateyWebFile @packageArgs
-
-# NeoHtop is a GUI application, so the shim must not wait for it to exit
-New-Item -Path (Join-Path $toolsPath 'NeoHtop.exe.gui') -ItemType File -Force | Out-Null
+Install-ChocolateyPackage @packageArgs
