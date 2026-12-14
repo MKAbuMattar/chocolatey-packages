@@ -54,10 +54,10 @@ Describe 'Get-GitHubLatest against GitHub' -Tag 'Integration' {
 
 Describe 'Get-GitHubRelease when /releases/latest is missing' {
   It 'falls back to the newest stable release in the list' {
-    Mock -ModuleName au_shared Invoke-GitHubApi -ParameterFilter { $Url -like '*/releases/latest' } {
+    Mock -ModuleName au_shared Invoke-GitHubApi -ParameterFilter { $Url -match '/releases/latest$' } {
       throw "GitHub API 404 for ${Url}: Not Found"
     }
-    Mock -ModuleName au_shared Invoke-GitHubApi -ParameterFilter { $Url -like '*/releases?*' } {
+    Mock -ModuleName au_shared Invoke-GitHubApi -ParameterFilter { $Url -match '/releases\?per_page=' } {
       @([pscustomobject]@{ tag_name = 'v2.0.0-rc1'; prerelease = $true; assets = @() },
         [pscustomobject]@{ tag_name = 'v1.9.0'; prerelease = $false; assets = @() })
     }

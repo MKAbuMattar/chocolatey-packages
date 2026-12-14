@@ -32,8 +32,12 @@ jobs:
         shell: pwsh
         run: Install-Module Pester -Scope CurrentUser -Force -MinimumVersion 5.5.0 -MaximumVersion 6.99.99
 
+      # The integration tests call the GitHub API; unauthenticated, they share the
+      # runner IP's 60 requests an hour and fail with 403 rate limit exceeded.
       - name: Run unit tests
         shell: pwsh
+        env:
+          github_api_key: ${{ secrets.GITHUB_TOKEN }}
         run: Invoke-Pester ./test -CI
 
   test:
