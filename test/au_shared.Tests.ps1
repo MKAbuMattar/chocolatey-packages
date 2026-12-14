@@ -69,3 +69,16 @@ Describe 'Get-GitHubRelease when /releases/latest is missing' {
     { Get-GitHubRelease -Repo 'o/r' } | Should -Throw '*500*'
   }
 }
+
+Describe 'Get-GitHubLatest -RequireAsset with a templated -Asset' {
+  It 'picks the newest release carrying the file named for its own version' {
+    Mock -ModuleName au_shared Invoke-GitHubApi -ParameterFilter { $Url -match '/releases\?per_page=' } {
+      @([pscustomobject]@{ tag_name = 'v0.18.13'; prerelease = $false; assets = @([pscustomobject]@{ name = 'App-0.18.8.exe' }) },
+        [pscustomobject]@{ tag_name = 'v0.18.8'; prerelease = $false; assets = @([pscustomobject]@{ name = 'App-0.18.8.exe' }) })
+    }
+    $latest = Get-GitHubLatest -Repo 'o/r' -Asset 'App-{version}.exe' -RequireAsset -WarningVariable w
+    $latest.Version | Should -Be '0.18.8'
+    $latest.URL64 | Should -Be 'https://github.com/o/r/releases/download/v0.18.8/App-0.18.8.exe'
+    $w | Should -BeNullOrEmpty
+  }
+}

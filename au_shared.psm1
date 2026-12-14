@@ -285,8 +285,10 @@ function Get-GitHubLatest {
 
         .Parameter RequireAsset
             Search only releases that carry -Asset, for upstreams that publish
-            releases without the Windows build. Without it, the release picked is
-            still swapped for the newest one carrying the asset when it lacks it.
+            releases without the Windows build. A templated -Asset is checked against
+            each release's own version. Without it, the release picked is still
+            swapped for the newest one carrying the asset when it lacks it, with a
+            warning.
 
         .Parameter TagPrefix
             See Get-GitHubRelease. Also dropped from the tag to get the version.
@@ -323,17 +325,14 @@ function Get-GitHubLatest {
     )
 
     if (!$Asset -and !$AssetPattern) { throw 'Get-GitHubLatest needs -Asset or -AssetPattern' }
-    # Releases are filtered by asset name, which is only known once the release is
-    # picked, so a templated name cannot be the thing releases are searched for.
-    if ($RequireAsset -and !$AssetPattern -and $Asset -match '{(version|tag)}') {
-        throw 'Get-GitHubLatest -RequireAsset needs a literal -Asset or an -AssetPattern'
-    }
 
     $find = @{ Repo = $Repo; PerPage = $PerPage; MaxPages = $MaxPages }
     if ($TagPrefix) { $find.TagPrefix = $TagPrefix }
     if ($TagPattern) { $find.TagPattern = $TagPattern }
     if ($RequireAsset) {
+        # A templated name is expanded against each release's own tag while searching.
         if ($AssetPattern) { $find.WithAssetPattern = $AssetPattern }
+        elseif ($Asset -match '{(version|tag)}') { $find.WithAssetTemplate = $Asset }
         else { $find.WithAsset = $Asset }
     }
 
