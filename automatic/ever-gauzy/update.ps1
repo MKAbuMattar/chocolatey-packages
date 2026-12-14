@@ -1,7 +1,7 @@
 import-module Chocolatey-AU
 Import-Module (Join-Path $PSScriptRoot '../../au_shared.psm1') -Global
 
-$repo = 'ever-co/ever-gauzy-agent'
+$repo = 'ever-co/gauzy-agent'
 
 function global:au_SearchReplace { Get-AuSearchReplace }
 
