@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>rustyfiles</id>
+    <version>1.2.2</version>
+    <title>rustyfiles</title>
+    <authors>gelenmedya</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/gelenmedya/rustyfiles/blob/main/LICENSE</licenseUrl>
+    <projectUrl>https://rustyfiles.com</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@652f421f9f85368bf0ac0ecef6439fe1b0292b38/icons/rustyfiles.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is rustyfiles?
+
+A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.
+
+## Usage
+
+This package installs the rustyfiles desktop app for the user running choco (under `%LocalAppData%\rustyfiles`). rustyfiles updates itself; the package follows upstream's stable releases only.
+]]></description>
+    <summary>A fast file manager for Windows: tabs, dual panes, archives as folders, previews. A File Explorer alternative written in Rust.</summary>
+    <releaseNotes>https://github.com/gelenmedya/rustyfiles/releases/tag/v1.2.2</releaseNotes>
+    <copyright>Copyright gelenmedya</copyright>
+    <tags>rustyfiles file-manager file-explorer explorer-alternative dual-pane tabs rust windows</tags>
+    <projectSourceUrl>https://github.com/gelenmedya/rustyfiles</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/gelenmedya/rustyfiles/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/rustyfiles</packageSourceUrl>
+    <docsUrl>https://rustyfiles.com</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
