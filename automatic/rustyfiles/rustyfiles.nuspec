@@ -8,7 +8,7 @@
     <owners>Mohammad Abu Mattar</owners>
     <licenseUrl>https://github.com/gelenmedya/rustyfiles/blob/main/LICENSE</licenseUrl>
     <projectUrl>https://rustyfiles.com</projectUrl>
-    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@652f421f9f85368bf0ac0ecef6439fe1b0292b38/icons/rustyfiles.png</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@642f84bd1e1b7259892ab0468454ec3bd3640485/icons/rustyfiles.png</iconUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <description><![CDATA[## What is rustyfiles?
 
