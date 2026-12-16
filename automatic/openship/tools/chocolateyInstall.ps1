@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/oblien/openship/releases/download/v2.1.1/Openship-win32-x64.zip'
-  checksum64     = '0827b7c76d2f94c0ab374ab59725eed27d455da70c04e8c1b5cc508bdacec35a'
+  url64          = 'https://github.com/oblien/openship/releases/download/v2.1.2/Openship-win32-x64.zip'
+  checksum64     = '5f2559f45ec734b0424c65857115ee9b8dd2b5e43732f8613b46d2ad69da9b37'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
