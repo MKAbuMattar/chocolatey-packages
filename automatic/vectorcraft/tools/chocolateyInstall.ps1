@@ -6,8 +6,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-windows-x64.msi'
-  checksum64     = 'bcc7c222e5cefaeca646ef45b885528e53926fc6247ac27fa47c4dad016b0268'
+  url64          = 'https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-windows-x64.msi'
+  checksum64     = 'dccad1c102d39ef39214bfb2064b92c4888c574a2c7cbd42023f0a43421dd55e'
   checksumType64 = 'sha256'
   softwareName   = 'VectorCraft*'
   silentArgs     = '/qn /norestart ALLUSERS=1'
