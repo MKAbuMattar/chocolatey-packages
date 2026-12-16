@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/tnodir/fort/releases/download/v3.21.9/FortFirewall-3.21.9-windows10-x86_64.exe'
-  checksum64     = '6d600a4330ba16efe88a497c1d21e79634d0dc9af3c66d076fe160c9545b82f8'
+  url64          = 'https://github.com/tnodir/fort/releases/download/v3.22.0/FortFirewall-3.22.0-windows10-x86_64.exe'
+  checksum64     = '4406b22d8aff68d4a7349c6ff38b3149b2f93de4026046fd03e72bd9aacc85fd'
   checksumType64 = 'sha256'
   softwareName   = 'Fort Firewall*'
   silentArgs     = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-'
