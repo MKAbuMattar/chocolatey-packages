@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Windows_x86_64.zip'
-  checksum64     = '15b658171f82622975f9d72037c7ad1ce8a5124cd1d516925c19c908a5b646d8'
+  url64          = 'https://github.com/github/github-mcp-server/releases/download/v2.4.1/github-mcp-server_Windows_x86_64.zip'
+  checksum64     = 'afd67ae06e307298d63335ff9621d2294e50bcdd05acf96f2437686593c87c99'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
