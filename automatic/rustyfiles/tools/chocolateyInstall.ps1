@@ -5,8 +5,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/gelenmedya/rustyfiles/releases/download/v1.2.2/rustyfiles-win-Setup.exe'
-  checksum64     = '5d12f9819dbb656915d5dcd049e8496f92ff52c086ec0248dea7a66b075c5d22'
+  url64          = 'https://github.com/gelenmedya/rustyfiles/releases/download/v1.3.0/rustyfiles-win-Setup.exe'
+  checksum64     = '80075b635c65866b677a1ac9d2e9b2547eab390a036d7470c843a699dae2765d'
   checksumType64 = 'sha256'
   softwareName   = 'rustyfiles*'
   silentArgs     = '--silent'
