@@ -6,8 +6,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-windows-x64.msi'
-  checksum64     = '871018fcc3c3b8ff91e5dee230de1775d98c1058b06e68cd2fc521bb01b629d6'
+  url64          = 'https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-windows-x64.msi'
+  checksum64     = 'aa85dc1dfc0c68c32a420a90b052a1877b099814d9ffa6c2fde5367366c5af10'
   checksumType64 = 'sha256'
   softwareName   = 'TextureCraft*'
   silentArgs     = '/qn /norestart ALLUSERS=1'
