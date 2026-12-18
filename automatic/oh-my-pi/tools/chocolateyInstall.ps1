@@ -6,8 +6,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 # and saves it as omp.exe, so the package does the same and Chocolatey shims `omp`.
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/can1357/oh-my-pi/releases/download/v19.7.1/omp-windows-x64.exe'
-  checksum64     = 'd5fa0192af0e870dd7b215c5615d02d6826c86224b2325c18f8e9b3dfd8e99f1'
+  url64          = 'https://github.com/can1357/oh-my-pi/releases/download/v19.8.0/omp-windows-x64.exe'
+  checksum64     = '54bf43ecd624e0a414587ad3f8cdfabf2d7f487594911225e298e590e5de2ccd'
   checksumType64 = 'sha256'
   fileFullPath   = Join-Path $toolsPath 'omp.exe'
 }
