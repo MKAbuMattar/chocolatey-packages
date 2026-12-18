@@ -5,8 +5,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://downloads.factory.ai/factory-desktop/releases/1.36.1/win32/x64/Factory-1.36.1%20Setup.exe'
-  checksum64     = '049f412731c518780fa74508be5e083b9dd0362288264dd134113b032fc06ce4'
+  url64          = 'https://downloads.factory.ai/factory-desktop/releases/1.37.0/win32/x64/Factory-1.37.0%20Setup.exe'
+  checksum64     = 'ea345829defbca49f7368cd8d2c6dada979716d3428aba3dae82b0705f3fa099'
   checksumType64 = 'sha256'
   softwareName   = 'Factory'
   silentArgs     = '--silent'
