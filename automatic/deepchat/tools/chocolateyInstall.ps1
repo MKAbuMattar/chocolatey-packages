@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-windows-x64.exe'
-  checksum64     = '05b516d273cad3975e03fc005e53ef020748ea0adb852130d8c104e1c091838e'
+  url64          = 'https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-x64.exe'
+  checksum64     = '002b16ac9236508eb252d0ce0c6528b57145cbd5eb632b32837aa9f7298e7100'
   checksumType64 = 'sha256'
   softwareName   = 'DeepChat*'
   silentArgs     = '/S'
