@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://bionic-installers.lmstudio.ai/win32/x64/1.2.6-2/Bionic-1.2.6-2-x64.exe'
-  checksum64     = '2508187696913cfa8a8dddf5a3ee28d7d47afec79681f05dcbc400c91a2f4314'
+  url64          = 'https://bionic-installers.lmstudio.ai/win32/x64/1.2.7-12/Bionic-1.2.7-12-x64.exe'
+  checksum64     = '418e82ad5dc29367ec6fb2f39ecce2fed7f2337205159169db9ebcea74c0950e'
   checksumType64 = 'sha256'
   softwareName   = 'Bionic*'
   silentArgs     = '/S'
