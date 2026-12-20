@@ -4,8 +4,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-win-x64-setup.exe'
-  checksum64     = 'cfcf4aa42be737c008c929c80da0ee272e42af1279d2b98dba71e3381b136303'
+  url64          = 'https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-win-x64-setup.exe'
+  checksum64     = 'e13c01db0054772747c46bb9b5872e2d3a45e8afb60d93343b1733b8b5cff980'
   checksumType64 = 'sha256'
   softwareName   = 'Cherry Studio*'
   silentArgs     = '/S'
