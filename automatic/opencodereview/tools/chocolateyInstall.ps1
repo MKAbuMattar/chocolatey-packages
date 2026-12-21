@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/alibaba/open-code-review/releases/download/v1.14.16/opencodereview-windows-amd64.exe'
-  checksum64     = 'c9e262037acd0fde503990d632c6ece0e982b2f46663dd1d4ff4b28943a33948'
+  url64          = 'https://github.com/alibaba/open-code-review/releases/download/v1.14.17/opencodereview-windows-amd64.exe'
+  checksum64     = 'c3007008b3ab2c1fd540ae3768c3a070e1fc279c79bc0861e17459e81d663b3a'
   checksumType64 = 'sha256'
   fileFullPath   = Join-Path $toolsPath 'opencodereview.exe'
 }
