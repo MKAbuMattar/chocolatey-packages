@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/Tracer-Cloud/opensre/releases/download/v0.1.2026.12.20/opensre_0.1.2026.12.20_windows-x64.zip'
-  checksum64     = 'abbd8c3fa09f9063c76fdef1cad06313f4f79fa2ca8aefff80815a2418c76894'
+  url64          = 'https://github.com/Tracer-Cloud/opensre/releases/download/v0.1.2026.12.21/opensre_0.1.2026.12.21_windows-x64.zip'
+  checksum64     = '3961e60b0a4fb1ec6e4cb35e72d2a9b3619e53135f0271057cde07f409913c69'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
