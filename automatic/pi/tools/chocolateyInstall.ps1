@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-windows-x64.zip'
-  checksum64     = 'ebfb395df6253aebf410f1efb27c8bc763d126b525f6a6b0adef6b952e5761cb'
+  url64          = 'https://github.com/earendil-works/pi/releases/download/v1.11.0/pi-windows-x64.zip'
+  checksum64     = '551ef784e8cb1e9ad72fe0ba266302072517794e695db2463c1b6f5a39115811'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
