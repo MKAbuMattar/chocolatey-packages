@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>rustyfiles</id>
-    <version>1.3.2</version>
+    <version>1.3.3</version>
     <title>rustyfiles</title>
     <authors>gelenmedya</authors>
     <owners>Mohammad Abu Mattar</owners>
@@ -19,7 +19,7 @@ A fast file manager for Windows and macOS that never freezes: tabs, dual panes, 
 This package installs the rustyfiles desktop app for the user running choco (under `%LocalAppData%\rustyfiles`). rustyfiles updates itself; the package follows upstream's stable releases only.
 ]]></description>
     <summary>A fast file manager for Windows: tabs, dual panes, archives as folders, previews. A File Explorer alternative written in Rust.</summary>
-    <releaseNotes>https://github.com/gelenmedya/rustyfiles/releases/tag/v1.3.2</releaseNotes>
+    <releaseNotes>https://github.com/gelenmedya/rustyfiles/releases/tag/v1.3.3</releaseNotes>
     <copyright>Copyright gelenmedya</copyright>
     <tags>rustyfiles file-manager file-explorer explorer-alternative dual-pane tabs rust windows</tags>
     <projectSourceUrl>https://github.com/gelenmedya/rustyfiles</projectSourceUrl>
