@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/download/v2026.51.7/Open.PDF.Studio_2026.51.7_x64-setup.exe'
-  checksum64     = '23cbb50adfa63780d49478da4306bb7c4a01010f0996b73a63023b4c83420a1e'
+  url64          = 'https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/download/v2026.52.1/Open.PDF.Studio_2026.52.1_x64-setup.exe'
+  checksum64     = 'f96fdf7162e61342c13040a0d1ea8c284c0d571cc55ab74994ab9b574d62b6fc'
   checksumType64 = 'sha256'
   softwareName   = 'Open PDF Studio*'
   silentArgs     = '/S'
