@@ -7,8 +7,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 # it is the newer one (https://github.com/storytold/wordcraft/issues/61).
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-x64-portable.zip'
-  checksum64     = '84a967c288c661a6ed08575501e33608cc975da788725a1a3fce170a714b66e0'
+  url64          = 'https://github.com/storytold/wordcraft/releases/download/v0.22.0/wordcraft-0.22.0-windows-x64-portable.zip'
+  checksum64     = 'a1776c0ae0f90b652f9a9d2c1a8c25badd793ba0bc1ca4f2f2d63b35755451c6'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
