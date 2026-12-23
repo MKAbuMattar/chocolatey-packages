@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/dont-be-evil-company/p2p.kiwi/releases/download/v4.4.1/p2p-kiwi-setup_x64.exe'
-  checksum64     = 'f027a5ea9237f7517df2621684cae0e416e05e750cc62642e299c5c8d83d0d1e'
+  url64          = 'https://github.com/dont-be-evil-company/p2p.kiwi/releases/download/v4.4.2/p2p-kiwi-setup_x64.exe'
+  checksum64     = 'b02f02904c77334f7f532451c72e623911b87e0d0621a99972159f10ccfbacb7'
   checksumType64 = 'sha256'
   softwareName   = 'p2p.kiwi*'
   silentArgs     = '/S'
