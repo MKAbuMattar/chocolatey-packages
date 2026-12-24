@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/inkeep/open-knowledge/releases/download/v1.3.0/OpenKnowledge-Setup-x64.exe'
-  checksum64     = '3316af60e8345746e8a5d89774699b6028ac331fc1bf27a9e8b5208803aa59cc'
+  url64          = 'https://github.com/inkeep/open-knowledge/releases/download/v1.3.1/OpenKnowledge-Setup-x64.exe'
+  checksum64     = '77e6225eb119a8886751c0c1bff7d003f6e7157c2a71c9de69acaf60c4f97a34'
   checksumType64 = 'sha256'
   softwareName   = 'OpenKnowledge*'
   silentArgs     = '/S'
