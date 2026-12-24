@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>mailcraft</id>
-    <version>0.18.0</version>
+    <version>0.19.0</version>
     <title>MailCraft</title>
     <authors>UCSLabs</authors>
     <owners>Mohammad Abu Mattar</owners>
@@ -22,7 +22,7 @@ The package installs the MailCraft desktop app. Start it from the Start Menu and
 your account. See [mailcraft.work](https://mailcraft.work) for more.
 ]]></description>
     <summary>Open-source mail, calendar and contacts program in pure Rust</summary>
-    <releaseNotes>https://github.com/UCSLabs/mailcraft/releases/tag/v0.18.0</releaseNotes>
+    <releaseNotes>https://github.com/UCSLabs/mailcraft/releases/tag/v0.19.0</releaseNotes>
     <copyright>Copyright MailCraft contributors</copyright>
     <tags>mailcraft email mail calendar contacts outlook imap microsoft-365 rust</tags>
     <projectSourceUrl>https://github.com/UCSLabs/mailcraft</projectSourceUrl>
