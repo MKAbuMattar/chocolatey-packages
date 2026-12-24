@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/cdxgen/cdxgen/releases/download/v13.11.0/cdxgen-windows-amd64.exe'
-  checksum64     = 'f14916b126294c759cb1fa41b6573fd17e01c913dc9fc39d967cd9c12ca4a112'
+  url64          = 'https://github.com/cdxgen/cdxgen/releases/download/v13.12.0/cdxgen-windows-amd64.exe'
+  checksum64     = 'c0abdda5316bb82f860fccd6cd4db9e12d1af7ce46397115dc39802e87d3e525'
   checksumType64 = 'sha256'
   fileFullPath   = Join-Path $toolsPath 'cdxgen.exe'
 }
