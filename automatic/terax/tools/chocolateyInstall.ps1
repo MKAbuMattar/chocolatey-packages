@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/crynta/terax-ai/releases/download/v0.9.0/Terax_0.9.0_x64_en-US.msi'
-  checksum64     = '82285f06beb9564f43ca1f0de4f9ca97552fa54393409b4a78b939f2ba9c895e'
+  url64          = 'https://github.com/crynta/terax-ai/releases/download/v1.0.1/Terax_1.0.1_x64_en-US.msi'
+  checksum64     = '219731b016e09bb2c4292af84719a7fb0e7935ec4f0946f70c5ec30f176b8290'
   checksumType64 = 'sha256'
   softwareName   = 'Terax*'
   silentArgs     = '/qn /norestart'
