@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/flet-dev/flet/releases/download/v1.1.4/flet-windows.zip'
-  checksum64     = 'f0bfde08366ba8995b3a5048a29c7af5703bb17e0ef99ee8537be799adc62448'
+  url64          = 'https://github.com/flet-dev/flet/releases/download/v1.2.0/flet-windows.zip'
+  checksum64     = '813c2c88170a94df3b042caa6ce9f3dd11ab06abdc8354edef3a078a250ef8b4'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
