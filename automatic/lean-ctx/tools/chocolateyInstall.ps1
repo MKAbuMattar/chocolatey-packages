@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/yvgude/lean-ctx/releases/download/v3.12.28/lean-ctx-x86_64-pc-windows-msvc.zip'
-  checksum64     = 'efd7aba5072cdf3e80ae2947e27729a21a77c1296b8873ab8b8152cdbbb9aaf9'
+  url64          = 'https://github.com/yvgude/lean-ctx/releases/download/v3.12.29/lean-ctx-x86_64-pc-windows-msvc.zip'
+  checksum64     = '975eee7164a7e759f1847a1146f638b2becaa4d6880ae051fc0f43ea852af9aa'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
