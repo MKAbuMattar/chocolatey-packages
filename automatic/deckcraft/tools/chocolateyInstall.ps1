@@ -6,8 +6,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64.msi'
-  checksum64     = '4b0d6145aa062b7ad6343b4602b2cdfb3c35be062d22e39ff17f346062a84c56'
+  url64          = 'https://github.com/storytold/deckcraft/releases/download/v0.21.0/deckcraft-0.21.0-windows-x64.msi'
+  checksum64     = '3e8de91966d3a4bb2ba2088be6564ba12df9c2d2278bd374ab38ff8851971e54'
   checksumType64 = 'sha256'
   softwareName   = 'DeckCraft*'
   silentArgs     = '/qn /norestart ALLUSERS=1'
