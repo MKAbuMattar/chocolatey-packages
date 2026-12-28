@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/AlexsJones/llmfit/releases/download/v1.1.27/llmfit-v1.1.27-x86_64-pc-windows-msvc.zip'
-  checksum64     = '019204e80bf3e2da16208833bd0b93445ed3e83dd33113b65a53d88e9030a118'
+  url64          = 'https://github.com/AlexsJones/llmfit/releases/download/v1.1.28/llmfit-v1.1.28-x86_64-pc-windows-msvc.zip'
+  checksum64     = '8508e657af49f7eb5ea22aeee1df5ea83fffabb3a9dfe9b9410ef7c72e837768'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
