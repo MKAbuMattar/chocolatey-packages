@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>notecraft</id>
+    <version>0.0.44</version>
+    <title>NoteCraft</title>
+    <authors>AlienTechSoftware</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/AlienTechSoftware/notecraft/blob/main/LICENSE-APACHE</licenseUrl>
+    <projectUrl>https://notecraft.cloud/</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@f9010f4bb80146b27e911e55bb1b0544bf839be4/icons/notecraft.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is NoteCraft?
+
+NoteCraft is an open-source note-taking and organization app, built to be user-friendly
+and cross-platform. Notes live in notebooks, sections and pages, and it imports OneNote,
+Joplin and Obsidian notes.
+
+## Usage
+
+The package installs the NoteCraft desktop app. Start it from the Start Menu. See
+[notecraft.cloud](https://notecraft.cloud/) for more.
+
+It also puts `notecraft-cli` on the PATH, to list, search, check and import notebooks
+from the command line (`notecraft-cli commands` lists everything it can do).
+]]></description>
+    <summary>Open-source note-taking and organization app, written in Rust</summary>
+    <releaseNotes>https://github.com/AlienTechSoftware/notecraft/releases/tag/v0.0.44</releaseNotes>
+    <copyright>Copyright (c) 2026 AlienTechSoftware and the NoteCraft contributors</copyright>
+    <tags>notecraft notes note-taking notebook onenote obsidian joplin rust</tags>
+    <projectSourceUrl>https://github.com/AlienTechSoftware/notecraft</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/AlienTechSoftware/notecraft/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/notecraft</packageSourceUrl>
+    <docsUrl>https://notecraft.cloud/</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
