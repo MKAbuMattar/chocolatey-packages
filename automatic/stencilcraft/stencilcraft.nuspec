@@ -8,7 +8,7 @@
     <owners>Mohammad Abu Mattar</owners>
     <licenseUrl>https://github.com/storytold/stencilcraft/blob/main/LICENSE-APACHE</licenseUrl>
     <projectUrl>https://github.com/storytold/stencilcraft</projectUrl>
-    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@62ec270a603b27ffe1ea4ec8bed43366233c749a/icons/stencilcraft.png</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@720598d2d93794d91a3e7744ece1937db6b321ae/icons/stencilcraft.png</iconUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <description><![CDATA[## What is StencilCraft?
 
