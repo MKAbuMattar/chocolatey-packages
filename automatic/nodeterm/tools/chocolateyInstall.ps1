@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/eneskirca/nodeterm/releases/download/v0.5.3/nodeterm-Setup-0.5.3.exe'
-  checksum64     = '47d53170f0e3d318c55db7073e8f24757b625486fcc3d3d8954873f24d18e608'
+  url64          = 'https://github.com/eneskirca/nodeterm/releases/download/v0.5.4/nodeterm-Setup-0.5.4.exe'
+  checksum64     = '5f82b1cd9737460f0f96d972301724107699685148111b16d8fc63239231933b'
   checksumType64 = 'sha256'
   softwareName   = 'NodeTerm*'
   silentArgs     = '/S'
