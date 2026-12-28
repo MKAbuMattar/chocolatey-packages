@@ -8,7 +8,7 @@
     <owners>Mohammad Abu Mattar</owners>
     <licenseUrl>https://github.com/AlienTechSoftware/notecraft/blob/main/LICENSE-APACHE</licenseUrl>
     <projectUrl>https://notecraft.cloud/</projectUrl>
-    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@f9010f4bb80146b27e911e55bb1b0544bf839be4/icons/notecraft.png</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@4249338d52e6a3f6ea0b422a6419135c9ca8eaad/icons/notecraft.png</iconUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <description><![CDATA[## What is NoteCraft?
 
