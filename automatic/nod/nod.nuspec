@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>nod</id>
-    <version>0.9.2</version>
+    <version>0.11.4</version>
     <title>Nod</title>
     <authors>n8n GmbH</authors>
     <owners>Mohammad Abu Mattar</owners>
@@ -24,7 +24,7 @@ of free disk space; Nod downloads its runtime the first time you start one. See
 [nod.n8n.io](https://nod.n8n.io/) for more.
 ]]></description>
     <summary>Open source personal agent with its own computer, by n8n</summary>
-    <releaseNotes>https://github.com/n8n-io/nod/releases/tag/nod-v0.9.2</releaseNotes>
+    <releaseNotes>https://github.com/n8n-io/nod/releases/tag/nod-v0.11.4</releaseNotes>
     <copyright>Copyright n8n GmbH</copyright>
     <tags>nod n8n ai agent assistant automation llm</tags>
     <projectSourceUrl>https://github.com/n8n-io/nod</projectSourceUrl>

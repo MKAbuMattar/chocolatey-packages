@@ -12,8 +12,8 @@ if ($build -lt 22000) {
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/n8n-io/nod/releases/download/nod-v0.9.2/nod-Setup-x64.exe'
-  checksum64     = '3236f594f341e0c4090d19ffadc1c37003932aa8dfc45256b9a6ac300037c72f'
+  url64          = 'https://github.com/n8n-io/nod/releases/download/nod-v0.11.4/nod-Setup-x64.exe'
+  checksum64     = '053ccd3f9958c657e5382a56dffa2fa9ae2bc22d55bbef2989b246255996ccf7'
   checksumType64 = 'sha256'
   softwareName   = 'Nod'
   silentArgs     = '/S'
