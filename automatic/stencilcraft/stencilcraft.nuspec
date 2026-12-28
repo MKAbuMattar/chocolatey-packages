@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>stencilcraft</id>
+    <version>0.1.1</version>
+    <title>StencilCraft</title>
+    <authors>storytold</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/storytold/stencilcraft/blob/main/LICENSE-APACHE</licenseUrl>
+    <projectUrl>https://github.com/storytold/stencilcraft</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@62ec270a603b27ffe1ea4ec8bed43366233c749a/icons/stencilcraft.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is StencilCraft?
+
+StencilCraft is an open-source stencil and cut-preparation studio for laser, vinyl
+and blade cutters, written in Rust by the ArtCraft team. It is in early development.
+
+## Usage
+
+The package installs the StencilCraft desktop app. Start it from the Start Menu. See the
+[project README](https://github.com/storytold/stencilcraft#readme) for more.
+
+It also puts `stencilcraft-cli` on the PATH: `stencilcraft-cli mcp` runs
+StencilCraft's MCP server, so AI agents can drive the app.
+]]></description>
+    <summary>Open-source stencil and cut-preparation studio for laser, vinyl and blade cutters, written in Rust</summary>
+    <releaseNotes>https://github.com/storytold/stencilcraft/releases/tag/v0.1.1</releaseNotes>
+    <copyright>Copyright (c) 2026 ArtCraft Team and the StencilCraft contributors</copyright>
+    <tags>stencilcraft stencil laser vinyl cutter svg design rust mcp</tags>
+    <projectSourceUrl>https://github.com/storytold/stencilcraft</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/storytold/stencilcraft/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/stencilcraft</packageSourceUrl>
+    <docsUrl>https://github.com/storytold/stencilcraft#readme</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
