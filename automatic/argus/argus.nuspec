@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>argus</id>
+    <version>0.10.0</version>
+    <title>Argus</title>
+    <authors>Ray-lea</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/Ray-lea/Argus/blob/main/LICENSE</licenseUrl>
+    <projectUrl>https://argustask.com</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@c992ddd210b66a4283985f8c5e86114f1dfa7307/icons/argus.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is Argus?
+
+Argus is a modern task manager for Windows, built with Rust and GPUI. It shows processes,
+performance, services, startup apps, network connections and history, and can replace
+the built-in Task Manager.
+
+## Usage
+
+The package installs Argus for all users. Start it from the Start Menu. See
+[argustask.com](https://argustask.com) for more.
+
+Argus updates itself; the package follows upstream's stable releases.
+]]></description>
+    <summary>A modern task manager for Windows, built with Rust and GPUI</summary>
+    <releaseNotes>https://github.com/Ray-lea/Argus/releases/tag/v0.10.0</releaseNotes>
+    <copyright>Copyright Ray-lea</copyright>
+    <tags>argus task-manager process-monitor system-monitor performance windows rust gpui</tags>
+    <projectSourceUrl>https://github.com/Ray-lea/Argus</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/Ray-lea/Argus/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/argus</packageSourceUrl>
+    <docsUrl>https://argustask.com</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
