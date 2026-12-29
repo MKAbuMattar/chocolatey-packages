@@ -1,24 +1,17 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
-
+# CodeNomad's own Rust setup: it installs per user under %LocalAppData%\Programs\CodeNomad
+# and registers a QuietUninstallString, so choco's auto uninstaller removes it. Up to
+# 1.3.0 upstream shipped an Electron zip, which this package unpacked and shimmed.
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v1.3.0/CodeNomad-Electron-windows-x64-1.3.0.zip'
-  checksum64     = 'b2ea5c364ed324f361bef620de6a3171d1fd7d36b28f4a1961277d0b26787cbd'
+  fileType       = 'EXE'
+  url64          = 'https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v2.1.2/CodeNomad-windows-x64-2.1.2-setup.exe'
+  checksum64     = '548e69fc59679fb540bb633ec3e36a794ac9f094c52e27bd12eb98f4960f1f67'
   checksumType64 = 'sha256'
-  unzipLocation  = $toolsPath
+  softwareName   = 'CodeNomad*'
+  silentArgs     = '--silent'
+  validExitCodes = @(0)
 }
 
-Install-ChocolateyZipPackage @packageArgs
-
-# CodeNomad bundles its own copies of tools the user may already have, so keep them
-# off PATH rather than shimming a second one
-Get-ChildItem -Path $toolsPath -Recurse -Include 'node.exe' | ForEach-Object {
-  New-Item -Path "$($_.FullName).ignore" -ItemType File -Force | Out-Null
-}
-
-# CodeNomad is a GUI application, so the shim must not wait for it to exit
-Get-ChildItem -Path $toolsPath -Recurse -Filter 'CodeNomad.exe' | ForEach-Object {
-  New-Item -Path "$($_.FullName).gui" -ItemType File -Force | Out-Null
-}
+Install-ChocolateyPackage @packageArgs
