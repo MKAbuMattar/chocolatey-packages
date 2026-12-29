@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>codenomad</id>
-    <version>1.3.0</version>
+    <version>2.1.2</version>
     <title>CodeNomad</title>
     <authors>NeuralNomadsAI</authors>
     <owners>Mohammad Abu Mattar</owners>
@@ -13,11 +13,16 @@
     <description><![CDATA[## What is CodeNomad?
 
 CodeNomad: The command center that puts AI coding on steroids.
+
+## Usage
+
+This package installs the CodeNomad desktop app for the user running choco (under
+`%LocalAppData%\Programs\CodeNomad`). Start it from the Start Menu.
 ]]></description>
     <summary>CodeNomad: The command center that puts AI coding on steroids</summary>
-    <releaseNotes>https://github.com/NeuralNomadsAI/CodeNomad/releases/tag/v1.3.0</releaseNotes>
+    <releaseNotes>https://github.com/NeuralNomadsAI/CodeNomad/releases/tag/v2.1.2</releaseNotes>
     <copyright>Copyright 2026 Neural Nomads</copyright>
-    <tags>codenomad ai coding-agent electron desktop</tags>
+    <tags>codenomad ai coding-agent desktop</tags>
     <projectSourceUrl>https://github.com/NeuralNomadsAI/CodeNomad</projectSourceUrl>
     <bugTrackerUrl>https://github.com/NeuralNomadsAI/CodeNomad/issues</bugTrackerUrl>
     <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/codenomad</packageSourceUrl>

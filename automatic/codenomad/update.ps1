@@ -6,7 +6,8 @@ $repo = 'NeuralNomadsAI/CodeNomad'
 function global:au_SearchReplace { Get-AuSearchReplace }
 
 function global:au_GetLatest {
-  Get-GitHubLatest -Repo $repo -Asset 'CodeNomad-Electron-windows-x64-{version}.zip'
+  # 2.0 dropped the Electron zip for a native per-user setup.
+  Get-GitHubLatest -Repo $repo -Asset 'CodeNomad-windows-x64-{version}-setup.exe'
 }
 
 update -ChecksumFor 64
