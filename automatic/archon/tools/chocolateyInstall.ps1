@@ -6,8 +6,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 # shims `archon`; the nuspec excludes it from the package so it is never bundled.
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/coleam00/Archon/releases/download/v0.21.0/archon-windows-x64.exe'
-  checksum64     = '6a8d9517c086c9601feda1098a6a95dc9bd546731254301cb4bdb510fcdc13ee'
+  url64          = 'https://github.com/coleam00/Archon/releases/download/v0.21.2/archon-windows-x64.exe'
+  checksum64     = '332cbb2335f2d5055bae5db3c43a1e8d8386c5e53898f9d7bb1e84e3f938388c'
   checksumType64 = 'sha256'
   fileFullPath   = Join-Path $toolsPath 'archon.exe'
 }
