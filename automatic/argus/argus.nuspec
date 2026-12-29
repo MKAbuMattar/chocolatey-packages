@@ -8,7 +8,7 @@
     <owners>Mohammad Abu Mattar</owners>
     <licenseUrl>https://github.com/Ray-lea/Argus/blob/main/LICENSE</licenseUrl>
     <projectUrl>https://argustask.com</projectUrl>
-    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@c992ddd210b66a4283985f8c5e86114f1dfa7307/icons/argus.png</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@5f8ea51369fd0c95f499db5591ad66d284300d5f/icons/argus.png</iconUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <description><![CDATA[## What is Argus?
 
