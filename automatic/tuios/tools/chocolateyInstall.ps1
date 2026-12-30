@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/Gaurav-Gosain/tuios/releases/download/v0.13.3/tuios_0.13.3_Windows_x86_64.tar.gz'
-  checksum64     = '0c1217af004fbb2d5b1867cb16bcf1f75dde7e35b371826dbcfb68e4967c084f'
+  url64          = 'https://github.com/Gaurav-Gosain/tuios/releases/download/v0.14.0/tuios_0.14.0_Windows_x86_64.tar.gz'
+  checksum64     = '7b4b0583924b8626e8deb5e81ba905733890b22828c0bf87c3e3860b39d736c2'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
