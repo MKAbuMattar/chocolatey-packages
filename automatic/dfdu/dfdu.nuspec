@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>dfdu</id>
+    <version>0.6.4</version>
+    <title>dfdu</title>
+    <authors>jordond</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/jordond/dfdu/blob/main/LICENSE</licenseUrl>
+    <projectUrl>https://dfdu.app</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@d4f76fd012f228c3b5d62296b9ce6b002081bcf4/icons/dfdu.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is dfdu?
+
+dfdu is a fast disk usage browser for the terminal: browse, sort and delete, with a treemap and cleanup recommendations.
+
+## Usage
+
+The package puts `dfdu` on the PATH; run it in a terminal.
+]]></description>
+    <summary>A fast disk usage browser for the terminal</summary>
+    <releaseNotes>https://github.com/jordond/dfdu/releases/tag/v0.6.4</releaseNotes>
+    <copyright>Copyright jordond</copyright>
+    <tags>dfdu disk-usage du disk-cleanup terminal tui cli rust</tags>
+    <projectSourceUrl>https://github.com/jordond/dfdu</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/jordond/dfdu/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/dfdu</packageSourceUrl>
+    <docsUrl>https://dfdu.app</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

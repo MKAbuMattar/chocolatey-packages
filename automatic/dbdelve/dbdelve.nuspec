@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>dbdelve</id>
+    <version>0.10.0</version>
+    <title>DBDelve</title>
+    <authors>ShayanAbbas1</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/ShayanAbbas1/dbdelve/blob/main/LICENSE</licenseUrl>
+    <projectUrl>https://dbdelve.github.io/</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@d4f76fd012f228c3b5d62296b9ce6b002081bcf4/icons/dbdelve.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is DBDelve?
+
+DBDelve is a fast and lightweight database client made in Rust and GPUI, for Postgres, MySQL, MariaDB, SQLite, DuckDB and more.
+
+## Usage
+
+The package installs DBDelve for all users. Start it from the Start Menu.
+]]></description>
+    <summary>Fast and lightweight database client made in Rust and GPUI</summary>
+    <releaseNotes>https://github.com/ShayanAbbas1/dbdelve/releases/tag/v0.10.0</releaseNotes>
+    <copyright>Copyright ShayanAbbas1</copyright>
+    <tags>dbdelve database db-client sql postgresql mysql sqlite gpui rust</tags>
+    <projectSourceUrl>https://github.com/ShayanAbbas1/dbdelve</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/ShayanAbbas1/dbdelve/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/dbdelve</packageSourceUrl>
+    <docsUrl>https://dbdelve.github.io/</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

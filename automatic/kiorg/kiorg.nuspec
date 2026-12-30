@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>kiorg</id>
+    <version>1.7.2</version>
+    <title>Kiorg</title>
+    <authors>houqp</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/houqp/kiorg/blob/main/LICENSE</licenseUrl>
+    <projectUrl>https://github.com/houqp/kiorg</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@d4f76fd012f228c3b5d62296b9ce6b002081bcf4/icons/kiorg.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is Kiorg?
+
+Kiorg is a fast, cross-platform file manager with VIM inspired keybinds, built with Rust and egui. It has tabs, bookmarks and previews for code, images, video, PDF and more.
+
+## Usage
+
+The package puts `kiorg` on the PATH; run it to open the file manager.
+]]></description>
+    <summary>A hacker's file manager with VIM inspired keybinds</summary>
+    <releaseNotes>https://github.com/houqp/kiorg/releases/tag/v1.7.2</releaseNotes>
+    <copyright>Copyright houqp</copyright>
+    <tags>kiorg file-manager file-browser vim egui rust</tags>
+    <projectSourceUrl>https://github.com/houqp/kiorg</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/houqp/kiorg/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/kiorg</packageSourceUrl>
+    <docsUrl>https://github.com/houqp/kiorg</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

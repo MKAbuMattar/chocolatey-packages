@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>sigma-file-manager</id>
+    <version>2.4.0</version>
+    <title>Sigma File Manager</title>
+    <authors>aleksey-hoffman</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/aleksey-hoffman/sigma-file-manager/blob/main/LICENSE.md</licenseUrl>
+    <projectUrl>https://github.com/aleksey-hoffman/sigma-file-manager</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@d4f76fd012f228c3b5d62296b9ce6b002081bcf4/icons/sigma-file-manager.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is Sigma File Manager?
+
+Sigma File Manager is a free, open-source, quickly evolving, modern file manager (explorer / browser) app for Windows and Linux.
+
+## Usage
+
+This package installs Sigma File Manager for the user running choco. Start it from the Start Menu.
+]]></description>
+    <summary>A free, open-source, modern file manager for Windows and Linux</summary>
+    <releaseNotes>https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v2.4.0</releaseNotes>
+    <copyright>Copyright aleksey-hoffman</copyright>
+    <tags>sigma-file-manager file-manager file-explorer explorer-alternative tauri rust</tags>
+    <projectSourceUrl>https://github.com/aleksey-hoffman/sigma-file-manager</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/aleksey-hoffman/sigma-file-manager/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/sigma-file-manager</packageSourceUrl>
+    <docsUrl>https://github.com/aleksey-hoffman/sigma-file-manager</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
