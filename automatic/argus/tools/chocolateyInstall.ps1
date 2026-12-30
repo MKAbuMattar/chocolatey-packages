@@ -5,8 +5,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/Ray-lea/Argus/releases/download/v0.10.0/Argus_0.10.0_x64-setup.exe'
-  checksum64     = '872e909567c4fe0d533a418aaf01860f4d293fd4fda1b6b18d30473e6765a82d'
+  url64          = 'https://github.com/Ray-lea/Argus/releases/download/v0.10.1/Argus_0.10.1_x64-setup.exe'
+  checksum64     = '75dc50e62fdb42a61d3b2735caf287b6d0471d2808c7ab59b6f6a62bfabef384'
   checksumType64 = 'sha256'
   softwareName   = 'Argus'
   silentArgs     = '/S'

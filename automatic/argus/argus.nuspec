@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>argus</id>
-    <version>0.10.0</version>
+    <version>0.10.1</version>
     <title>Argus</title>
     <authors>Ray-lea</authors>
     <owners>Mohammad Abu Mattar</owners>
@@ -24,7 +24,7 @@ The package installs Argus for all users. Start it from the Start Menu. See
 Argus updates itself; the package follows upstream's stable releases.
 ]]></description>
     <summary>A modern task manager for Windows, built with Rust and GPUI</summary>
-    <releaseNotes>https://github.com/Ray-lea/Argus/releases/tag/v0.10.0</releaseNotes>
+    <releaseNotes>https://github.com/Ray-lea/Argus/releases/tag/v0.10.1</releaseNotes>
     <copyright>Copyright Ray-lea</copyright>
     <tags>argus task-manager process-monitor system-monitor performance windows rust gpui</tags>
     <projectSourceUrl>https://github.com/Ray-lea/Argus</projectSourceUrl>
