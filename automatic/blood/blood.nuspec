@@ -8,7 +8,7 @@
     <owners>Mohammad Abu Mattar</owners>
     <licenseUrl>https://github.com/anomalyco/blood/blob/dev/LICENSE</licenseUrl>
     <projectUrl>https://blood-lang.org</projectUrl>
-    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@8802c2644e66cc41bbe39ab5b7e91fd85db12a51/icons/blood.png</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@78b0887c3fbda8844c6f5c7bce3fa00582b01014/icons/blood.png</iconUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <description><![CDATA[## What is Blood?
 
