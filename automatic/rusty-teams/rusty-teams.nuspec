@@ -8,7 +8,7 @@
     <owners>Mohammad Abu Mattar</owners>
     <licenseUrl>https://github.com/danieldaeschle/rusty-teams/blob/main/LICENSE</licenseUrl>
     <projectUrl>https://rusty-teams.app/</projectUrl>
-    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@d4f76fd012f228c3b5d62296b9ce6b002081bcf4/icons/rusty-teams.png</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@5443afdfce4a70a5f62338435f63838241b833de/icons/rusty-teams.png</iconUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <description><![CDATA[## What is rusty-teams?
 
