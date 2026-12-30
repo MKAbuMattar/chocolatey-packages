@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>arke</id>
+    <version>0.15.2</version>
+    <title>Arke</title>
+    <authors>Koimsurai</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/Koimsurai/Arke/blob/main/LICENSE</licenseUrl>
+    <projectUrl>https://arke.page</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@8af21ed16fda13cb66a19a79d085a7215333ec59/icons/arke.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is Arke?
+
+Arke is a fast, beautiful file explorer for Windows that never freezes. It is GPU-rendered with GPUI and written in Rust.
+
+## Usage
+
+The package installs Arke for all users. Start it from the Start Menu.
+]]></description>
+    <summary>A fast file explorer for Windows that never makes you wait</summary>
+    <releaseNotes>https://github.com/Koimsurai/Arke/releases/tag/v0.15.2</releaseNotes>
+    <copyright>Copyright Koimsurai</copyright>
+    <tags>arke file-explorer file-manager explorer-alternative windows gpui rust</tags>
+    <projectSourceUrl>https://github.com/Koimsurai/Arke</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/Koimsurai/Arke/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/arke</packageSourceUrl>
+    <docsUrl>https://arke.page</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
