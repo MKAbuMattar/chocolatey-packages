@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>bongocat</id>
+    <version>2.4.2</version>
+    <title>BongoCat</title>
+    <authors>ayangweb</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/ayangweb/BongoCat/blob/master/LICENSE</licenseUrl>
+    <projectUrl>https://github.com/ayangweb/BongoCat</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@8af21ed16fda13cb66a19a79d085a7215333ec59/icons/bongocat.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is BongoCat?
+
+BongoCat is a cross-platform interactive desktop pet: a cat that sits on your desktop and taps along as you type and click.
+
+## Usage
+
+This package installs BongoCat for the user running choco. Start it from the Start Menu.
+]]></description>
+    <summary>An interactive desktop pet that brings fun to your desktop</summary>
+    <releaseNotes>https://github.com/ayangweb/BongoCat/releases/tag/v2.4.2</releaseNotes>
+    <copyright>Copyright ayangweb</copyright>
+    <tags>bongocat bongo-cat desktop-pet fun tauri</tags>
+    <projectSourceUrl>https://github.com/ayangweb/BongoCat</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/ayangweb/BongoCat/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/bongocat</packageSourceUrl>
+    <docsUrl>https://github.com/ayangweb/BongoCat</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

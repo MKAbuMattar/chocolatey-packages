@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>cinny-desktop</id>
+    <version>5.0.3</version>
+    <title>Cinny Desktop</title>
+    <authors>cinnyapp</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/cinnyapp/cinny-desktop/blob/main/LICENSE</licenseUrl>
+    <projectUrl>https://cinny.in</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@8af21ed16fda13cb66a19a79d085a7215333ec59/icons/cinny-desktop.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is Cinny Desktop?
+
+Cinny is a Matrix client focused on a simple, elegant and secure interface. This is its desktop app.
+
+## Usage
+
+The package installs Cinny for all users. Start it from the Start Menu.
+]]></description>
+    <summary>Yet another Matrix client for desktop</summary>
+    <releaseNotes>https://github.com/cinnyapp/cinny-desktop/releases/tag/v5.0.3</releaseNotes>
+    <copyright>Copyright cinnyapp</copyright>
+    <tags>cinny matrix chat messaging client tauri</tags>
+    <projectSourceUrl>https://github.com/cinnyapp/cinny-desktop</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/cinnyapp/cinny-desktop/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/cinny-desktop</packageSourceUrl>
+    <docsUrl>https://cinny.in</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

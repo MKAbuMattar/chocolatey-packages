@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>spotify-player</id>
+    <version>0.26.0</version>
+    <title>spotify-player</title>
+    <authors>aome510</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/aome510/spotify-player/blob/master/LICENSE</licenseUrl>
+    <projectUrl>https://github.com/aome510/spotify-player</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@8af21ed16fda13cb66a19a79d085a7215333ec59/icons/spotify-player.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is spotify-player?
+
+spotify-player is a fast, easy to use and configurable Spotify player in the terminal. It is an unofficial client and requires a Spotify Premium account.
+
+## Usage
+
+The package puts `spotify_player` on the PATH; run it in a terminal and sign in on first start.
+]]></description>
+    <summary>A Spotify player in the terminal with full feature parity</summary>
+    <releaseNotes>https://github.com/aome510/spotify-player/releases/tag/v0.26.0</releaseNotes>
+    <copyright>Copyright aome510</copyright>
+    <tags>spotify-player spotify music player terminal tui cli rust</tags>
+    <projectSourceUrl>https://github.com/aome510/spotify-player</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/aome510/spotify-player/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/spotify-player</packageSourceUrl>
+    <docsUrl>https://github.com/aome510/spotify-player</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

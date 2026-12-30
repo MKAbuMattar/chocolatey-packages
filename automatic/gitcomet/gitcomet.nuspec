@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>gitcomet</id>
+    <version>0.4.0</version>
+    <title>GitComet</title>
+    <authors>Auto-Explore</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/Auto-Explore/GitComet/blob/dev/LICENSE-AGPL-3.0</licenseUrl>
+    <projectUrl>https://gitcomet.dev</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@8af21ed16fda13cb66a19a79d085a7215333ec59/icons/gitcomet.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is GitComet?
+
+GitComet is a fast, open-source user interface for Git workflows.
+
+## Usage
+
+The package installs GitComet for all users. Start it from the Start Menu.
+]]></description>
+    <summary>A fast, open-source user interface for Git workflows</summary>
+    <releaseNotes>https://github.com/Auto-Explore/GitComet/releases/tag/v0.4.0</releaseNotes>
+    <copyright>Copyright Auto-Explore</copyright>
+    <tags>gitcomet git git-gui git-client gpui rust</tags>
+    <projectSourceUrl>https://github.com/Auto-Explore/GitComet</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/Auto-Explore/GitComet/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/gitcomet</packageSourceUrl>
+    <docsUrl>https://gitcomet.dev</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

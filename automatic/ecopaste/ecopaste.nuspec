@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>ecopaste</id>
+    <version>2.4.1</version>
+    <title>EcoPaste</title>
+    <authors>ayangweb</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/ayangweb/EcoPaste/blob/master/LICENSE</licenseUrl>
+    <projectUrl>https://ecopaste-website.vercel.app</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@8af21ed16fda13cb66a19a79d085a7215333ec59/icons/ecopaste.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is EcoPaste?
+
+EcoPaste is a cross-platform clipboard manager. It keeps a searchable history of text, images and files you copy.
+
+## Usage
+
+The package puts `ecopaste` on the PATH; run it to start the clipboard manager.
+]]></description>
+    <summary>Cross-platform clipboard management tool</summary>
+    <releaseNotes>https://github.com/ayangweb/EcoPaste/releases/tag/v2.4.1</releaseNotes>
+    <copyright>Copyright ayangweb</copyright>
+    <tags>ecopaste clipboard clipboard-manager productivity</tags>
+    <projectSourceUrl>https://github.com/ayangweb/EcoPaste</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/ayangweb/EcoPaste/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/ecopaste</packageSourceUrl>
+    <docsUrl>https://ecopaste-website.vercel.app</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" exclude="tools\*.exe" />
+  </files>
+</package>
