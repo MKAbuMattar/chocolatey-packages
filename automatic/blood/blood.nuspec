@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>blood</id>
+    <version>0.0.28</version>
+    <title>Blood</title>
+    <authors>anomalyco</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/anomalyco/blood/blob/dev/LICENSE</licenseUrl>
+    <projectUrl>https://blood-lang.org</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@8802c2644e66cc41bbe39ab5b7e91fd85db12a51/icons/blood.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is Blood?
+
+Blood is a stupidly fast language for building anything: command-line tools, servers
+and native desktop apps, from one compiler and standard library.
+
+## Usage
+
+The package puts `blood` and `bdev` on the PATH:
+
+```powershell
+blood new hello
+cd hello
+blood test
+```
+
+Windows support is experimental upstream. To build programs, Blood needs LLVM (Clang 16
+or newer and `lld-link.exe`) and the Visual Studio Build Tools with the C++ desktop
+workload and a Windows SDK. See the
+[Windows guide](https://github.com/anomalyco/blood/blob/dev/docs/windows-bootstrap.md).
+`blood update` does not work on Windows; upgrade with `choco upgrade blood`.
+]]></description>
+    <summary>A stupidly fast language for building anything</summary>
+    <releaseNotes>https://github.com/anomalyco/blood/releases/tag/v0.0.28</releaseNotes>
+    <copyright>Copyright anomalyco</copyright>
+    <tags>blood programming-language compiler language cli</tags>
+    <projectSourceUrl>https://github.com/anomalyco/blood</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/anomalyco/blood/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/blood</packageSourceUrl>
+    <docsUrl>https://blood-lang.org</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
