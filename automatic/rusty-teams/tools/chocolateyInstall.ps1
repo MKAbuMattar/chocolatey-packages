@@ -6,8 +6,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 # Chocolatey shims `rusty-teams`; the nuspec excludes it from the package.
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/danieldaeschle/rusty-teams/releases/download/v0.12.0/rusty-teams-0.12.0-windows-amd64.exe'
-  checksum64     = 'e20d1cc6bac6d3ba6e0efcb5be85e4acba5305fa756ac5c1843f835628cb34a5'
+  url64          = 'https://github.com/danieldaeschle/rusty-teams/releases/download/v0.13.0/rusty-teams-0.13.0-windows-amd64.exe'
+  checksum64     = '306825457e10f9aba2ab7ac51f0f5704083a3dee86ef8371ec54479c36d63046'
   checksumType64 = 'sha256'
   fileFullPath   = Join-Path $toolsPath 'rusty-teams.exe'
 }
