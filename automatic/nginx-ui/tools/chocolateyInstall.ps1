@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/0xJacky/nginx-ui/releases/download/v3.6.0/nginx-ui-windows-64.zip'
-  checksum64     = '1a4d7ed4bbf3d7058fb00b564490c4ca00f80b0d47525dc05808196c63047b2a'
+  url64          = 'https://github.com/0xJacky/nginx-ui/releases/download/v3.6.1/nginx-ui-windows-64.zip'
+  checksum64     = 'b400c4a59277b995863e3837bcf921edb785982bf677ad4342aed952dd174cf2'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
