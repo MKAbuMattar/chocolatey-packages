@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>athas</id>
-    <version>0.21.3</version>
+    <version>0.22.0</version>
     <title>Athas</title>
     <authors>athasdev</authors>
     <owners>Mohammad Abu Mattar</owners>
@@ -19,7 +19,7 @@ Athas is a lightweight, cross-platform code editor written in Rust and drawn by 
 The package installs the Athas desktop app for all users. Start it from the Start Menu.
 ]]></description>
     <summary>A lightweight code editor written in Rust and drawn by the GPU with GPUI</summary>
-    <releaseNotes>https://github.com/athasdev/athas/releases/tag/v0.21.3</releaseNotes>
+    <releaseNotes>https://github.com/athasdev/athas/releases/tag/v0.22.0</releaseNotes>
     <copyright>Copyright athasdev</copyright>
     <tags>athas code-editor editor ide git vim ai gpui rust</tags>
     <projectSourceUrl>https://github.com/athasdev/athas</projectSourceUrl>
