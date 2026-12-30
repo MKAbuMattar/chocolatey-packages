@@ -6,8 +6,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-x64.msi'
-  checksum64     = 'b5aeef74c989811159bef331faac80fb4508307c56b74a139573bb03b1e4cbcb'
+  url64          = 'https://github.com/storytold/anicraft/releases/download/v0.4.0/anicraft-0.4.0-windows-x64.msi'
+  checksum64     = '9c70ec80387f49cbebe402515e8933766fc18f60900271f6d13432af9283cee5'
   checksumType64 = 'sha256'
   softwareName   = 'AniCraft*'
   silentArgs     = '/qn /norestart ALLUSERS=1'
