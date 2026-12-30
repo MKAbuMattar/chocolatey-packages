@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>rusty-teams</id>
+    <version>0.12.0</version>
+    <title>rusty-teams</title>
+    <authors>danieldaeschle</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/danieldaeschle/rusty-teams/blob/main/LICENSE</licenseUrl>
+    <projectUrl>https://rusty-teams.app/</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@d4f76fd012f228c3b5d62296b9ce6b002081bcf4/icons/rusty-teams.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is rusty-teams?
+
+rusty-teams is a fast, native Microsoft Teams chat client written in Rust and drawn with GPUI. It is an unofficial client, not made by Microsoft.
+
+## Usage
+
+The package puts `rusty-teams` on the PATH; run it to open the app.
+]]></description>
+    <summary>A fast, native Microsoft Teams chat client</summary>
+    <releaseNotes>https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.12.0</releaseNotes>
+    <copyright>Copyright danieldaeschle</copyright>
+    <tags>rusty-teams teams chat messaging gpui rust</tags>
+    <projectSourceUrl>https://github.com/danieldaeschle/rusty-teams</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/danieldaeschle/rusty-teams/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/rusty-teams</packageSourceUrl>
+    <docsUrl>https://rusty-teams.app/</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" exclude="**\*.exe" />
+  </files>
+</package>

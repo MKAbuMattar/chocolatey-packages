@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>rustwtm</id>
+    <version>0.47.0</version>
+    <title>RustWTM</title>
+    <authors>RustWTM</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/RustWTM/RustWTM/blob/main/LICENSE</licenseUrl>
+    <projectUrl>https://rustwtm.com</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@d4f76fd012f228c3b5d62296b9ce6b002081bcf4/icons/rustwtm.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is RustWTM?
+
+RustWTM is a Windows task manager and resource governor written in Rust. Monitor processes, limit their CPU and memory use, and keep your PC responsive.
+
+## Usage
+
+The package installs RustWTM for all users. Start it from the Start Menu.
+]]></description>
+    <summary>Windows task manager and resource governor written in Rust</summary>
+    <releaseNotes>https://github.com/RustWTM/RustWTM/releases/tag/v0.47.0</releaseNotes>
+    <copyright>Copyright RustWTM</copyright>
+    <tags>rustwtm task-manager process-manager cpu-limiter system-monitor windows rust</tags>
+    <projectSourceUrl>https://github.com/RustWTM/RustWTM</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/RustWTM/RustWTM/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/rustwtm</packageSourceUrl>
+    <docsUrl>https://rustwtm.com</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

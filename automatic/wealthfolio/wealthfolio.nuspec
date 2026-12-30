@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>wealthfolio</id>
+    <version>3.14.1</version>
+    <title>Wealthfolio</title>
+    <authors>wealthfolio</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/wealthfolio/wealthfolio/blob/main/LICENSE</licenseUrl>
+    <projectUrl>https://wealthfolio.app</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@d4f76fd012f228c3b5d62296b9ce6b002081bcf4/icons/wealthfolio.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is Wealthfolio?
+
+Wealthfolio is a beautiful, private, local-first personal finance tracker: investments, net worth, spending and simulations, with your data kept on your machine.
+
+## Usage
+
+The package installs the Wealthfolio desktop app for all users. Start it from the Start Menu.
+]]></description>
+    <summary>A private, local-first personal finance tracker</summary>
+    <releaseNotes>https://github.com/wealthfolio/wealthfolio/releases/tag/v3.14.1</releaseNotes>
+    <copyright>Copyright wealthfolio</copyright>
+    <tags>wealthfolio finance portfolio-tracker investments budget local-first tauri</tags>
+    <projectSourceUrl>https://github.com/wealthfolio/wealthfolio</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/wealthfolio/wealthfolio/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/wealthfolio</packageSourceUrl>
+    <docsUrl>https://wealthfolio.app</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

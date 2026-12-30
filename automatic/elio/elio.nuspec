@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>elio</id>
+    <version>1.16.0</version>
+    <title>elio</title>
+    <authors>elio-fm</authors>
+    <owners>Mohammad Abu Mattar</owners>
+    <licenseUrl>https://github.com/elio-fm/elio/blob/main/LICENSE-MIT</licenseUrl>
+    <projectUrl>https://elio-fm.github.io/</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@d4f76fd012f228c3b5d62296b9ce6b002081bcf4/icons/elio.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><![CDATA[## What is elio?
+
+elio is a snappy, batteries-included terminal file manager written in Rust, with file previews, fast navigation and sensible defaults.
+
+## Usage
+
+The package puts `elio` on the PATH; run it in a terminal.
+]]></description>
+    <summary>Snappy, batteries-included terminal file manager</summary>
+    <releaseNotes>https://github.com/elio-fm/elio/releases/tag/v1.16.0</releaseNotes>
+    <copyright>Copyright elio-fm</copyright>
+    <tags>elio file-manager terminal tui cli file-preview rust</tags>
+    <projectSourceUrl>https://github.com/elio-fm/elio</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/elio-fm/elio/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/elio</packageSourceUrl>
+    <docsUrl>https://elio-fm.github.io/</docsUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
