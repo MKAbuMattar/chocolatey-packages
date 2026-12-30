@@ -6,8 +6,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/tangency-labs/solidcraft/releases/download/v0.77.0/solidcraft-0.77.0-windows-x64.msi'
-  checksum64     = 'b7351362b31c7a3262656830a376461d39628f60170ad03f6ff53368720708a1'
+  url64          = 'https://github.com/tangency-labs/solidcraft/releases/download/v0.78.0/solidcraft-0.78.0-windows-x64.msi'
+  checksum64     = 'cfb62231bcb5ca0290141388186df8b9bf8514c31dceff8a8b1596d9825832e9'
   checksumType64 = 'sha256'
   softwareName   = 'SolidCraft*'
   silentArgs     = '/qn /norestart ALLUSERS=1'
