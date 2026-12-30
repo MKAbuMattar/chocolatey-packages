@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/genspark-ai/genoffice/releases/download/v0.15.893/GenOfficeSetup-v0.15.893-x64.exe'
-  checksum64     = 'ef21df370a1c790e4f87a16186f54b744303cc287892201f455bc285bd2252d6'
+  url64          = 'https://github.com/genspark-ai/genoffice/releases/download/v0.15.1296/GenOfficeSetup-v0.15.1296-x64.exe'
+  checksum64     = 'a0b8e1491a270e8b057992264806f6d12ad174ec35ee6dc350c8fce442a055c3'
   checksumType64 = 'sha256'
   softwareName   = 'GenOffice*'
   silentArgs     = '/S'
