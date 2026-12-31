@@ -5,8 +5,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.45/notecraft-0.0.45-windows-x64.msi'
-  checksum64     = '064835aa3f95095134ef0bee8252016431129acd49f6bbb297eb90ffb2eb13e5'
+  url64          = 'https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.46/notecraft-0.0.46-windows-x64.msi'
+  checksum64     = 'bb331689e8914a2da54988ac0dccf0ebaea7fbe7ba8c9c7932bc0f663c51d696'
   checksumType64 = 'sha256'
   softwareName   = 'NoteCraft*'
   silentArgs     = '/qn /norestart ALLUSERS=1'
