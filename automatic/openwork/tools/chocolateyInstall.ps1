@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
-  url64          = 'https://github.com/different-ai/openwork/releases/download/v0.18.84/openwork-win-x64-0.18.84.exe'
-  checksum64     = '1c6ec371b59da39948065d0f8f1a47cdc1b44e626c1e6c483a8655948d066eff'
+  url64          = 'https://github.com/different-ai/openwork/releases/download/v0.18.85/openwork-win-x64-0.18.85.exe'
+  checksum64     = '84bd9214d670cd11956c93f05558f37d25622e4ee427853cea1ce681248e4073'
   checksumType64 = 'sha256'
   softwareName   = 'Openwork*'
   silentArgs     = '/S'
