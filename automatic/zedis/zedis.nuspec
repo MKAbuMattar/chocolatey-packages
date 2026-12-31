@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>zedis</id>
-    <version>0.21.0</version>
+    <version>0.22.0</version>
     <title>Zedis</title>
     <authors>vicanso</authors>
     <owners>Mohammad Abu Mattar</owners>
@@ -19,7 +19,7 @@ Zedis is a fast, native Redis and Valkey GUI written in Rust and drawn with GPUI
 The package installs the Zedis desktop app for all users. Start it from the Start Menu.
 ]]></description>
     <summary>A blazing-fast, native Redis GUI built with Rust and GPUI</summary>
-    <releaseNotes>https://github.com/vicanso/zedis/releases/tag/v0.21.0</releaseNotes>
+    <releaseNotes>https://github.com/vicanso/zedis/releases/tag/v0.22.0</releaseNotes>
     <copyright>Copyright vicanso</copyright>
     <tags>zedis redis redis-client database gui gpui rust</tags>
     <projectSourceUrl>https://github.com/vicanso/zedis</projectSourceUrl>
