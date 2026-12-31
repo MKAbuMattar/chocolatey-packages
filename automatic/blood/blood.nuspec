@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>blood</id>
-    <version>0.0.28</version>
+    <version>0.0.29</version>
     <title>Blood</title>
     <authors>anomalyco</authors>
     <owners>Mohammad Abu Mattar</owners>
@@ -32,7 +32,7 @@ workload and a Windows SDK. See the
 `blood update` does not work on Windows; upgrade with `choco upgrade blood`.
 ]]></description>
     <summary>A stupidly fast language for building anything</summary>
-    <releaseNotes>https://github.com/anomalyco/blood/releases/tag/v0.0.28</releaseNotes>
+    <releaseNotes>https://github.com/anomalyco/blood/releases/tag/v0.0.29</releaseNotes>
     <copyright>Copyright anomalyco</copyright>
     <tags>blood programming-language compiler language cli</tags>
     <projectSourceUrl>https://github.com/anomalyco/blood</projectSourceUrl>

@@ -4,8 +4,8 @@
 # they find relative to themselves, so unpack it whole and let choco shim the two exes.
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/anomalyco/blood/releases/download/v0.0.28/blood-0.0.28-windows-x86_64.zip'
-  checksum64     = '096ab95093b94792736121437f43f5eed7a240d14030196c126db79dd1f6aa0b'
+  url64          = 'https://github.com/anomalyco/blood/releases/download/v0.0.29/blood-0.0.29-windows-x86_64.zip'
+  checksum64     = 'd171ec135ccffc0ef69a218c25bcb349578775ad614adc26799cbc832d1388bb'
   checksumType64 = 'sha256'
   unzipLocation  = Split-Path -Parent $MyInvocation.MyCommand.Definition
 }
