@@ -1,23 +1,35 @@
-<?xml version="1.0"?>
-<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if "Ω" doesn't appear, the file has been saved with the wrong encoding. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>ms-apm</id>
     <version>1.0.2</version>
     <title>Agent Package Manager</title>
-    <authors>microsoft</authors>
+    <authors>Microsoft</authors>
     <owners>Mohammad Abu Mattar</owners>
     <licenseUrl>https://github.com/microsoft/apm/blob/main/LICENSE</licenseUrl>
     <projectUrl>https://microsoft.github.io/apm/</projectUrl>
     <iconUrl>https://cdn.jsdelivr.net/gh/MKAbuMattar/chocolatey-packages@3b4828624c0a6928874ffe4fcaf4a157214231a8/icons/ms-apm.png</iconUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
-    <description><![CDATA[## What is Agent Package Manager?
+    <description><![CDATA[### What is Agent Package Manager?
 
-Agent Package Manager
+An open-source dependency manager for the agent supply chain.
+
+One manifest, one lockfile and one org policy for the skills, plugins and MCP servers your agents load, with the harnesses and marketplaces you already use.
+
+GitHub Copilot | Claude Code | Grok Build | Cursor | OpenCode | Codex | Gemini CLI | Windsurf | Kiro | Pi
+
+### Why APM
+
+What a coding agent loads decides what it knows and what it can do: skills, instructions, prompts, agents, hooks, plugins and MCP servers. Today teams copy those files between repositories and hand-edit MCP config for every tool. The copies drift, nobody can say which version a repository follows, and nothing reproduces the setup on the next laptop or in CI.
+
+**APM treats them as dependencies.** Declare them once in `apm.yml`. `apm install` writes each one in every harness's own format and records the exact commit, plus a SHA-256 hash of every file it wrote, in `apm.lock.yaml`. Think `package.json` and `package-lock.json`, or `Cargo.toml` and `Cargo.lock`, for your agents, with transitive dependency resolution included.
+
 ]]></description>
     <summary>Agent Package Manager</summary>
     <releaseNotes>https://github.com/microsoft/apm/releases/tag/v1.0.2</releaseNotes>
     <copyright>Copyright Microsoft Corporation</copyright>
-    <tags>ms-apm ai-agents claude-code codex-cli context-engineering github-copilot package-manager prompt-engineering</tags>
+    <tags>apm ms-apm ai-agents claude-code codex-cli context-engineering github-copilot package-manager prompt-engineering</tags>
     <projectSourceUrl>https://github.com/microsoft/apm</projectSourceUrl>
     <bugTrackerUrl>https://github.com/microsoft/apm/issues</bugTrackerUrl>
     <packageSourceUrl>https://github.com/MKAbuMattar/chocolatey-packages/tree/main/automatic/ms-apm</packageSourceUrl>
