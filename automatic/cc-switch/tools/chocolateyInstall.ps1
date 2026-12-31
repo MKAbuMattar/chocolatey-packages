@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'MSI'
-  url64          = 'https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Windows.msi'
-  checksum64     = '0e80539a356f379b5d41bb377df19e04b440a5497c3936594fbece031dff3efa'
+  url64          = 'https://github.com/farion1231/cc-switch/releases/download/v4.0.66/CC-Switch-v4.0.66-Windows.msi'
+  checksum64     = 'bcd7bee67533a0e6a34682195a88af2621908b9fbd07c7e82bc5410472d92882'
   checksumType64 = 'sha256'
   softwareName   = 'CC Switch*'
   silentArgs     = '/qn /norestart'
