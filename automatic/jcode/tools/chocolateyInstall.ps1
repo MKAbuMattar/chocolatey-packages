@@ -6,8 +6,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 # shims `jcode`; the nuspec excludes it from the package so it is never bundled.
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/1jehuang/jcode/releases/download/v1.12.0/jcode-windows-x86_64.exe'
-  checksum64     = '720f537ff0061a99f62a7ffe744adeb71f1dff0ff98c0bf1462b0bc4562780c9'
+  url64          = 'https://github.com/1jehuang/jcode/releases/download/v1.12.2/jcode-windows-x86_64.exe'
+  checksum64     = '1f361875d90e6af8ee7eb06204789772f09a35ef52bc2cc9725aba51c22d5e19'
   checksumType64 = 'sha256'
   fileFullPath   = Join-Path $toolsPath 'jcode.exe'
 }
