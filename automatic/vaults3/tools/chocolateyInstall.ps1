@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/Kodiqa-Solutions/VaultS3/releases/download/v5.0.24/vaults3-windows-amd64.tar.gz'
-  checksum64     = '0912f6088a4a3820fe9c0290db76aa97daa137357b5f7c7e99152898d0d71acc'
+  url64          = 'https://github.com/Kodiqa-Solutions/VaultS3/releases/download/v5.0.25/vaults3-windows-amd64.tar.gz'
+  checksum64     = 'fe007f6a89aae3656231abb9372b5b7eaa2323acf12582d115be4d256587a4f6'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
