@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>rustwtm</id>
-    <version>0.47.1</version>
+    <version>0.47.2</version>
     <title>RustWTM</title>
     <authors>RustWTM</authors>
     <owners>Mohammad Abu Mattar</owners>
@@ -19,7 +19,7 @@ RustWTM is a Windows task manager and resource governor written in Rust. Monitor
 The package installs RustWTM for all users. Start it from the Start Menu.
 ]]></description>
     <summary>Windows task manager and resource governor written in Rust</summary>
-    <releaseNotes>https://github.com/RustWTM/RustWTM/releases/tag/v0.47.1</releaseNotes>
+    <releaseNotes>https://github.com/RustWTM/RustWTM/releases/tag/v0.47.2</releaseNotes>
     <copyright>Copyright RustWTM</copyright>
     <tags>rustwtm task-manager process-manager cpu-limiter system-monitor windows rust</tags>
     <projectSourceUrl>https://github.com/RustWTM/RustWTM</projectSourceUrl>
