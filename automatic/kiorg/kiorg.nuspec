@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>kiorg</id>
-    <version>1.7.2</version>
+    <version>1.7.3</version>
     <title>Kiorg</title>
     <authors>houqp</authors>
     <owners>Mohammad Abu Mattar</owners>
@@ -19,7 +19,7 @@ Kiorg is a fast, cross-platform file manager with VIM inspired keybinds, built w
 The package puts `kiorg` on the PATH; run it to open the file manager.
 ]]></description>
     <summary>A hacker's file manager with VIM inspired keybinds</summary>
-    <releaseNotes>https://github.com/houqp/kiorg/releases/tag/v1.7.2</releaseNotes>
+    <releaseNotes>https://github.com/houqp/kiorg/releases/tag/v1.7.3</releaseNotes>
     <copyright>Copyright houqp</copyright>
     <tags>kiorg file-manager file-browser vim egui rust</tags>
     <projectSourceUrl>https://github.com/houqp/kiorg</projectSourceUrl>

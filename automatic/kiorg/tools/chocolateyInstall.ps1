@@ -5,8 +5,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/houqp/kiorg/releases/download/v1.7.2/kiorg-v1.7.2-x86_64-windows.zip'
-  checksum64     = 'f9557df6ed05043ff2410a1653257641357d0e0e821ca967c78d7fcec067fb68'
+  url64          = 'https://github.com/houqp/kiorg/releases/download/v1.7.3/kiorg-v1.7.3-x86_64-windows.zip'
+  checksum64     = '85704e57378d434fc473e5e065d982ff2ce55ebf710b18fdcd4a3270c4521870'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
