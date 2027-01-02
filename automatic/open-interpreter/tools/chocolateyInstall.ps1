@@ -4,8 +4,8 @@ $toolsPath = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64          = 'https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.75/open-interpreter-package-x86_64-pc-windows-msvc.tar.gz'
-  checksum64     = '8354ec2f4f66949d3b9c9b9aae0fb0f98a5b3b74f750a0c46597f50e8a13adb6'
+  url64          = 'https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.78/open-interpreter-package-x86_64-pc-windows-msvc.tar.gz'
+  checksum64     = '63370fdefb74f9fcb361f7bd4ab0777065c0555c217c61d1fa43c35d0b8ae112'
   checksumType64 = 'sha256'
   unzipLocation  = $toolsPath
 }
